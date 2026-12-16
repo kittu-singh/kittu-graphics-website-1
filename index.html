@@ -1,960 +1,2200 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-  <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <meta property="og:title" content="Kittu Graphics">
-    <meta property="og:description" content="Professional Printing, Graphic Designing & Customized Gifts">
-
-    <meta property="og:image" content="">
-
-    <meta property="og:url" content="https://kittu-graphics-web.vercel.app/">
-    <meta property="og:type" content="website">
-</head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Kittu Graphics | Professional Printing & Designing</title>
-<meta name="description" content="Kittu Graphics - professional graphic designing, flex, digital and offset printing services.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
-
-<style>
-:root{
-  --primary:#ff5a00;
-  --primary-dark:#d94300;
-  --dark:#101318;
-  --text:#20242b;
-  --muted:#6b7280;
-  --light:#f6f7f9;
-  --white:#fff;
-  --border:#e8eaee;
-  --shadow:0 16px 45px rgba(16,19,24,.10);
-}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font-family:Inter,Arial,sans-serif;color:var(--text);background:#fff;line-height:1.6}
-a{color:inherit;text-decoration:none}
-img{max-width:100%;display:block}
-.container{width:min(1180px,92%);margin:auto}
-
-header{
-  min-height:760px;
-  color:#fff;
-  position:relative;
-  overflow:hidden;
-  background:
-    linear-gradient(105deg,rgba(5,7,10,.88),rgba(5,7,10,.52)),
-    url("https://i.postimg.cc/L6dJBmN6/Complete-Printing-Partner-Showcase.png") center/cover no-repeat;
-}
-header:after{
-  content:"";position:absolute;inset:auto -10% -150px;height:280px;
-  background:#fff;border-radius:50% 50% 0 0/35% 35% 0 0;
-}
-.navbar{
-  height:82px;display:flex;align-items:center;justify-content:space-between;
-  border-bottom:1px solid rgba(255,255,255,.14);position:relative;z-index:2
-}
-.logo{font-family:Poppins,sans-serif;font-size:25px;font-weight:800;letter-spacing:-.5px}
-.logo span{color:var(--primary)}
-nav ul{display:flex;list-style:none;gap:7px;align-items:center}
-nav a{display:block;padding:10px 15px;border-radius:9px;font-weight:600;font-size:14px;color:#f7f7f7;transition:.25s}
-nav a:hover{background:rgba(255,255,255,.11);color:#fff}
-.nav-btn{background:var(--primary)!important}
-.nav-btn:hover{background:var(--primary-dark)!important;transform:translateY(-1px)}
-
-.hero{position:relative;z-index:1;min-height:650px;display:flex;align-items:center}
-.hero-content{max-width:760px;padding:70px 0 110px}
-.eyebrow{display:inline-flex;align-items:center;gap:8px;background:rgba(255,90,0,.13);
-border:1px solid rgba(255,120,50,.35);padding:8px 13px;border-radius:999px;
-font-size:13px;font-weight:700;color:#ffb18a;margin-bottom:22px}
-.eyebrow i{width:7px;height:7px;background:var(--primary);border-radius:50%;display:block}
-h1{font-family:Poppins,sans-serif;font-size:clamp(42px,6vw,76px);line-height:1.03;letter-spacing:-2.5px;margin-bottom:18px}
-h1 span{color:var(--primary)}
-.hero-text{font-size:18px;color:#d8dbe0;max-width:650px;margin-bottom:30px}
-.hero-actions{display:flex;gap:13px;flex-wrap:wrap}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 21px;border-radius:10px;font-weight:700;font-size:14px;transition:.25s}
-.btn-primary{background:var(--primary);color:#fff;box-shadow:0 9px 25px rgba(255,90,0,.25)}
-.btn-primary:hover{background:var(--primary-dark);transform:translateY(-2px)}
-.btn-outline{border:1px solid rgba(255,255,255,.3);color:#fff;background:rgba(255,255,255,.06)}
-.btn-outline:hover{background:#fff;color:#111}
-.typing-wrap{margin:26px 0 0;font-size:20px;font-weight:700}
-#typing-text{color:#ff9b6a}
-
-section{padding:82px 0}
-.section-head{text-align:center;max-width:720px;margin:0 auto 38px}
-.kicker{color:var(--primary);font-weight:800;font-size:13px;text-transform:uppercase;letter-spacing:1.6px;margin-bottom:8px}
-.section-head h2,.about-copy h2{font-family:Poppins,sans-serif;font-size:clamp(30px,4vw,44px);line-height:1.15;margin-bottom:12px;letter-spacing:-1px}
-.section-head p,.about-copy p{color:var(--muted);font-size:16px}
-
-.about{background:#fff}
-.about-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:60px;align-items:center}
-.about-copy h2 span{color:var(--primary)}
-.about-copy p{margin:16px 0}
-.about-list{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:25px}
-.about-item{padding:15px;background:var(--light);border:1px solid var(--border);border-radius:12px;font-weight:700;font-size:14px}
-.about-item b{color:var(--primary);margin-right:7px}
-.about-panel{background:linear-gradient(145deg,#15181d,#252a31);color:#fff;border-radius:22px;padding:38px;box-shadow:var(--shadow);position:relative;overflow:hidden}
-.about-panel:before{content:"KG";position:absolute;right:-10px;top:-35px;font-size:180px;font-weight:900;color:rgba(255,255,255,.04)}
-.stat-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;position:relative;z-index:1}
-.stat{padding:20px;border:1px solid rgba(255,255,255,.12);border-radius:14px;background:rgba(255,255,255,.05)}
-.stat strong{font-size:30px;color:#ff965f;display:block;font-family:Poppins,sans-serif}
-.stat span{color:#bfc4cb;font-size:13px}
-
-.services-section{background:var(--light)}
-.services{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
-.service-card{background:#fff;padding:27px 23px;border:1px solid var(--border);border-radius:16px;transition:.3s}
-.service-card:hover{transform:translateY(-7px);box-shadow:var(--shadow);border-color:#ffd2bf}
-.icon{width:48px;height:48px;border-radius:12px;background:#fff1ea;color:var(--primary);display:grid;place-items:center;font-size:22px;margin-bottom:18px}
-.service-card h3{font-family:Poppins,sans-serif;font-size:18px;margin-bottom:7px}
-.service-card p{color:var(--muted);font-size:14px}
-
-.products-section{background:#fff}
-.products{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
-.product-card{background:#fff;border:1px solid var(--border);border-radius:16px;overflow:hidden;transition:.3s}
-.product-card:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
-.product-image{height:215px;background:#f1f2f4;overflow:hidden}
-.product-image img{width:100%;height:100%;object-fit:cover;transition:.45s}
-.product-card:hover .product-image img{transform:scale(1.06)}
-.product-info{padding:16px 17px 18px}
-.product-info h3{font-family:Poppins,sans-serif;font-size:16px;margin-bottom:3px}
-.product-info span{font-size:12px;color:var(--muted)}
-
-.cta{padding:0 0 82px}
-.cta-box{background:linear-gradient(115deg,#171a1f,#292e35);border-radius:24px;padding:46px 50px;color:#fff;display:flex;align-items:center;justify-content:space-between;gap:30px}
-.cta-box h2{font-family:Poppins,sans-serif;font-size:32px;line-height:1.2;margin-bottom:8px}
-.cta-box p{color:#c5c9ce}
-
-footer{background:#0d0f12;color:#aeb3ba;padding:30px 0}
-.footer-inner{display:flex;align-items:center;justify-content:space-between;gap:20px;font-size:13px}
-.footer-brand{color:#fff;font-family:Poppins,sans-serif;font-weight:800;font-size:18px}
-.footer-brand span{color:var(--primary)}
-
-@media(max-width:900px){
-  nav ul{gap:0}nav a{padding:9px 9px;font-size:12px}
-  .services,.products{grid-template-columns:repeat(2,1fr)}
-  .about-grid{grid-template-columns:1fr;gap:30px}
-}
-@media(max-width:620px){
-  header{min-height:690px}.navbar{height:auto;padding:17px 0;align-items:flex-start;gap:12px}
-  nav ul{flex-wrap:wrap;justify-content:flex-end}nav a{padding:6px 7px}
-  .hero{min-height:600px}.hero-content{padding:55px 0 100px}
-  h1{font-size:43px;letter-spacing:-1.5px}
-  .hero-text{font-size:15px}.typing-wrap{font-size:16px}
-  section{padding:62px 0}.services,.products{grid-template-columns:1fr}
-  .about-list,.stat-grid{grid-template-columns:1fr 1fr}
-  .cta-box{padding:30px 24px;display:block}.cta-box .btn{margin-top:20px}
-  .footer-inner{display:block;text-align:center}.footer-brand{margin-bottom:7px}
-}
-</style>
-
-
-
-
-<style id="contact-link-upgrade">
-.nav-btn,.btn[href="#contact"]{cursor:pointer}
-.nav-btn:focus-visible,.btn[href="#contact"]:focus-visible{
-  outline:3px solid rgba(255,145,95,.65);outline-offset:3px
-}
-</style>
-
-
-<style id="single-page-contact">
-.contact-section{background:#f6f7f9}
-.contact-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:28px;align-items:stretch}
-.contact-info,.contact-form{background:#fff;border:1px solid var(--border);border-radius:22px;padding:28px;box-shadow:var(--shadow)}
-.contact-card{display:flex;gap:15px;align-items:center;padding:17px 0;border-bottom:1px solid var(--border)}
-.contact-card:last-of-type{border-bottom:0}
-.contact-icon{width:46px;height:46px;display:grid;place-items:center;border-radius:13px;background:#fff0e9;color:var(--primary);font-size:20px}
-.contact-card strong{display:block;font-family:Poppins,sans-serif;font-size:14px}
-.contact-card a,.contact-card span{display:block;color:var(--muted);font-size:13px;margin-top:2px}
-.whatsapp-contact{display:flex;justify-content:center;align-items:center;gap:9px;margin-top:20px;padding:14px;border-radius:12px;background:#15181d;color:#fff;font-weight:800}
-.contact-form label{display:block;font-size:13px;font-weight:700;margin-bottom:15px}
-.contact-form input,.contact-form select,.contact-form textarea{display:block;width:100%;margin-top:7px;border:1px solid var(--border);border-radius:10px;padding:12px 13px;font:inherit;outline:none;background:#fff}
-.contact-form input:focus,.contact-form select:focus,.contact-form textarea:focus{border-color:var(--primary);box-shadow:0 0 0 3px rgba(255,90,0,.09)}
-.form-row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-.contact-form small{display:block;margin-top:12px;color:var(--primary);font-weight:700}
-@media(max-width:700px){.contact-grid,.form-row{grid-template-columns:1fr}.contact-info,.contact-form{padding:22px}}
-</style>
-
-
-<style id="kg-hero-visual">
-.kg-hero-visual{
-  position:absolute;right:4%;top:50%;transform:translateY(-48%);
-  width:500px;height:500px;z-index:1;pointer-events:none;
-}
-.kg-visual-card{
-  position:absolute;inset:35px;border-radius:32px;overflow:hidden;
-  background:linear-gradient(145deg,#171a1f,#090b0e);
-  border:1px solid rgba(255,255,255,.14);
-  box-shadow:0 35px 90px rgba(0,0,0,.38);
-}
-.kg-visual-card:before{
-  content:"";position:absolute;inset:0;
-  background:radial-gradient(circle at 80% 15%,rgba(255,91,26,.42),transparent 30%),
-             linear-gradient(145deg,rgba(255,255,255,.06),transparent 50%);
-}
-.kg-paper{
-  position:absolute;left:58px;right:58px;top:55px;bottom:55px;
-  background:#fff;border-radius:16px;padding:34px 28px;color:#15181d;
-  transform:rotate(-3deg);box-shadow:0 25px 50px rgba(0,0,0,.28);
-}
-.kg-paper:after{
-  content:"";position:absolute;right:-18px;bottom:-18px;width:110px;height:110px;
-  background:#ff5b1a;border-radius:50%;opacity:.9;
-}
-.kg-mark{
-  width:62px;height:62px;border-radius:17px;display:grid;place-items:center;
-  background:linear-gradient(135deg,#ff5b1a,#ff914f);color:#fff;
-  font:800 22px Poppins,sans-serif;margin-bottom:45px;
-}
-.kg-title{
-  font:800 37px/.98 Poppins,sans-serif;letter-spacing:-1px;
-}
-.kg-title span{color:#ff5b1a}
-.kg-rule{height:3px;width:72px;background:#ff5b1a;margin:18px 0}
-.kg-subtitle{font-size:11px;font-weight:800;letter-spacing:2px;color:#626873}
-.kg-services{
-  position:absolute;bottom:30px;left:28px;right:28px;
-  display:flex;gap:7px;flex-wrap:wrap;
-}
-.kg-services span{
-  padding:7px 9px;border-radius:8px;background:#f1f2f4;
-  font-size:9px;font-weight:800;
-}
-.kg-floating-word{
-  position:absolute;right:-4px;top:72px;z-index:3;
-  font:800 14px Poppins,sans-serif;letter-spacing:3px;color:#fff;
-  background:#ff5b1a;padding:11px 15px;border-radius:10px;
-  box-shadow:0 15px 35px rgba(255,91,26,.28);
-}
-@media(max-width:1000px){.kg-hero-visual{right:-10%;opacity:.72;transform:translateY(-48%) scale(.82)}}
-@media(max-width:760px){.kg-hero-visual{display:none}}
-</style>
-
-
-<style id="kg-banner-image">
-header{
-  min-height:780px !important;
-  position:relative;
-  background:
-    linear-gradient(90deg,rgba(4,5,7,.82) 0%,rgba(4,5,7,.48) 48%,rgba(4,5,7,.18) 100%),
-    url("kittu-graphics-hero.png") center center/cover no-repeat !important;
-}
-header:before{display:none!important}
-.hero{min-height:690px!important}
-.kg-hero-visual{display:none!important}
-@media(max-width:760px){
-  header{min-height:650px!important;background-position:center!important}
-}
-</style>
-
-
-<style id="final-header-banner-fix">
-/* FINAL HEADER: use the supplied Kittu Graphics banner cleanly */
-header#home{
-  position:relative !important;
-  min-height:560px !important;
-  height:560px !important;
-  overflow:hidden !important;
-  background:#111 !important;
-}
-
-/* Full banner image, no stretching and no extra hero text over it */
-header#home::after{
-  content:"";
-  position:absolute;
-  inset:0;
-  z-index:0;
-  background:url("kittu-graphics-banner.png") center top / 100% auto no-repeat;
-  background-color:#111;
-}
-
-/* Keep only the navigation visible above the banner */
-header#home .navbar{
-  position:relative;
-  z-index:5;
-  background:linear-gradient(180deg,rgba(0,0,0,.48),rgba(0,0,0,0));
-}
-
-/* Remove the old hero text/visuals from the banner */
-header#home .hero,
-header#home .kg-hero-visual{
-  display:none !important;
-}
-
-@media(max-width:900px){
-  header#home{
-    min-height:430px !important;
-    height:430px !important;
-  }
-}
-@media(max-width:600px){
-  header#home{
-    min-height:300px !important;
-    height:300px !important;
-  }
-  header#home .navbar{
-    background:rgba(8,9,11,.72);
-  }
-}
-</style>
-
-
-<style id="working-header-fix">
-header{
-  min-height:560px !important;
-  height:560px !important;
-  position:relative !important;
-  overflow:hidden !important;
-  background-image:url("kittu-graphics-banner.png") !important;
-  background-repeat:no-repeat !important;
-  background-position:center center !important;
-  background-size:cover !important;
-  background-color:#111 !important;
-}
-header::after{
-  content:"" !important;
-  position:absolute !important;
-  inset:0 !important;
-  height:auto !important;
-  background:transparent !important;
-  border-radius:0 !important;
-  z-index:1 !important;
-}
-.navbar{
-  position:relative !important;
-  z-index:5 !important;
-  background:rgba(0,0,0,.20) !important;
-}
-.hero{
-  display:none !important;
-}
-.kg-hero-visual{
-  display:none !important;
-}
-@media(max-width:900px){
-  header{height:430px !important;min-height:430px !important;background-size:cover !important}
-}
-@media(max-width:600px){
-  header{height:300px !important;min-height:300px !important}
-}
-</style>
-
-
-<style id="final-hero-text-fix">
-/* FIX: Make "Print your ideas. Make them stand out." visible again */
-header#home{
-  min-height:760px !important;
-  height:760px !important;
-  position:relative !important;
-  overflow:hidden !important;
-  color:#fff !important;
-  background:
-    linear-gradient(90deg,rgba(8,10,13,.90) 0%,rgba(8,10,13,.68) 48%,rgba(8,10,13,.28) 100%),
-    url("https://i.postimg.cc/Y0wrzwDm/35f8d3c0-981c-4048-adc6-f5acf17ff4a8.png") center/cover no-repeat !important;
-  background-color:#111 !important;
-}
-
-/* Remove the old full-header pseudo overlay that was covering the hero */
-header#home::after{
-  content:none !important;
-}
-
-/* Navbar stays above everything */
-header#home .navbar{
-  position:relative !important;
-  z-index:10 !important;
-  background:transparent !important;
-}
-
-/* SHOW THE HERO CONTENT */
-header#home .hero{
-  display:flex !important;
-  position:relative !important;
-  z-index:5 !important;
-  min-height:678px !important;
-  align-items:center !important;
-}
-
-header#home .hero-content{
-  display:block !important;
-  visibility:visible !important;
-  opacity:1 !important;
-  max-width:760px !important;
-  padding:70px 0 110px !important;
-}
-
-header#home .hero h1{
-  display:block !important;
-  visibility:visible !important;
-  opacity:1 !important;
-  color:#fff !important;
-}
-
-header#home .hero h1 span{
-  color:#ff5a00 !important;
-}
-
-header#home .hero .hero-text{
-  display:block !important;
-  visibility:visible !important;
-  opacity:1 !important;
-  color:#e2e5e9 !important;
-}
-
-header#home .hero .eyebrow,
-header#home .hero .hero-actions,
-header#home .hero .typing-wrap{
-  visibility:visible !important;
-  opacity:1 !important;
-}
-
-/* Hide only the extra decorative visual */
-header#home .kg-hero-visual{
-  display:none !important;
-}
-
-@media(max-width:900px){
-  header#home{
-    min-height:650px !important;
-    height:650px !important;
-  }
-  header#home .hero{
-    min-height:568px !important;
-  }
-}
-
-@media(max-width:600px){
-  header#home{
-    min-height:650px !important;
-    height:650px !important;
-  }
-  header#home .hero{
-    min-height:568px !important;
-  }
-  header#home .hero-content{
-    padding:45px 0 80px !important;
-  }
-}
-</style>
-
-</head>
-
-<body>
-<header id="home">
-  <div class="container navbar">
-    <a class="logo" href="#home">Kittu <span>Graphics</span></a>
-    <nav>
-      <ul>
-        <li><a href="#home">Home</a></li>
-        <li><a href="#about">About</a></li>
-        <li><a href="#services">Services</a></li>
-        <li><a href="#products">Products</a></li>
-        <li><a class="nav-btn" href="#contact">Contact</a></li>
-      </ul>
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <meta content="#17191d" name="theme-color"/>
+  <title>Kittu Graphics Printing Press</title>
+  <!-- Browser Tab Logo (Favicon) -->
+<link rel="icon" type="image/webp" href="Images/kittu-graphics-logo.webp">
+  <meta content="Kittu Graphics offers printing, corporate gifts, signage, customized products and branding solutions in New Delhi." name="description"/>
+  <link href="https://fonts.googleapis.com" rel="preconnect"/>
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+  <link href="style.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <!-- =====================================================
+       PAGE SECTION GUIDE
+       Header | Hero | About | Services | Products | Gallery
+       Our Clients | Contact | Footer
+       Each section is labelled below to make editing easier.
+       ===================================================== -->
+  <a class="skip-link" href="#catalog">
+   Skip to products
+  </a>
+  <!-- HEADER AREA: Utility search and quick quote -->
+  <div class="utility-search">
+   <div class="wrap utility-inner">
+    <a aria-label="Kittu Graphics home" class="mini-brand" href="#home">
+   
+    </a>
+    <label class="site-search">
+     &telrec;
+     <input aria-label="Search for products" id="site-search" placeholder="Find your product (e.g. mug, banner, card)..." type="search"/>
+    </label>
+    <a class="utility-quote" href="https://wa.me/919811351107" rel="noopener" target="_blank">
+     Quote on WhatsApp &nearrow;
+    </a>
+   </div>
+  </div>
+  <!-- HEADER AREA: Contact information bar -->
+  <div class="topbar">
+   <div class="wrap topbar-inner">
+    <span>
+     PRINTING &bull; BRANDING &bull; CUSTOM GIFTS &bull; SIGNAGE
+    </span>
+    <div>
+     <a href="tel:+919811351107">
+      +91 9811351107
+     </a>
+     <a href="mailto:kittugraphics97@gmail.com">
+      kittugraphics97@gmail.com
+     </a>
+    </div>
+   </div>
+  </div>
+  <!-- HEADER AREA: Main navigation and hero banner -->
+  <header id="home">
+   <div class="wrap">
+    <nav class="navbar">
+     <a aria-label="Kittu Graphics home" class="brand brand-logo" href="#home">
+      <img alt="Kittu Graphics &mdash; Designing &amp; Printing" src="Images/kittu-graphics-logo.webp"/>
+     </a>
+     <button aria-expanded="false" aria-label="Toggle navigation" class="mobile-toggle" id="mobile-toggle">
+      ☰
+     </button>
+     <div class="nav-links" id="nav-links">
+      <a href="#home">
+       Home
+      </a>
+      <a href="#about">
+       About Us
+      </a>
+      <div class="nav-products">
+       <button aria-expanded="false" id="products-menu-button">
+        Products &amp; Services
+        <span>
+         ⌄
+        </span>
+       </button>
+       <div class="mega-menu" id="mega-menu">
+        <div class="mega-col">
+         <b>
+          OFFSET &amp; DIGITAL PRINTING
+         </b>
+         <a href="#corporate">
+          Business Cards
+         </a>
+         <a href="#corporate">
+          Letterheads &amp; Envelopes
+         </a>
+         <a href="#corporate">
+          Flyers &amp; Brochures
+         </a>
+         <a href="#corporate">
+          Bill Books &amp; Diaries
+         </a>
+         <a href="#corporate">
+          Wedding Cards
+         </a>
+         <a href="#corporate">
+          ID Cards &amp; Lanyards
+         </a>
+        </div>
+        <div class="mega-col">
+         <b>
+          CORPORATE GIVEAWAYS
+         </b>
+         <a href="#gifts">
+          Customized Mugs
+         </a>
+         <a href="#gifts">
+          Pens &amp; Bottles
+         </a>
+         <a href="#gifts">
+          T-Shirts &amp; Caps
+         </a>
+         <a href="#gifts">
+          Keychains
+         </a>
+         <a href="#gifts">
+          Awards &amp; Medals
+         </a>
+         <a href="#gifts">
+          Carry Bags
+         </a>
+         <a href="#branding-services">
+          Corporate Gift Sets
+         </a>
+         <a href="#branding-services">
+          Staff Uniforms
+         </a>
+        </div>
+        <div class="mega-col">
+         <b>
+          LARGE FORMAT &amp; SIGNAGE
+         </b>
+         <a href="#large-format">
+          Flex Banners
+         </a>
+         <a href="#large-format">
+          Vinyl Printing
+         </a>
+         <a href="#large-format">
+          One Way Vision
+         </a>
+         <a href="#large-format">
+          Acrylic Sign Boards
+         </a>
+         <a href="#large-format">
+          Rollup Standees
+         </a>
+         <a href="#large-format">
+          Stickers &amp; Labels
+         </a>
+         <a href="#branding-services">
+          Vehicle Branding
+         </a>
+         <a href="#branding-services">
+          Showroom Branding
+         </a>
+        </div>
+        <div class="mega-feature">
+         <span>
+          YOUR BRAND, OUR PRINT
+         </span>
+         <strong>
+          Make every
+          <br/>
+          impression count.
+         </strong>
+         <a href="#contact">
+          Get a free quote &nearrow;
+         </a>
+        </div>
+       </div>
+      </div>
+      <a href="#clients">
+       Our Clients
+      </a>
+      <a href="#gallery">
+       Gallery
+      </a>
+      <a href="#contact">
+       Contact
+      </a>
+      <a class="quote-nav" href="https://wa.me/919123203897" rel="noopener" target="_blank">
+       Quote on WhatsApp &nearrow;
+      </a>
+     </div>
     </nav>
-  </div>
-
-  
-
-<div class="kg-hero-visual" aria-label="Kittu Graphics professional printing design">
-  <div class="kg-visual-card">
-    <div class="kg-paper">
-      <div class="kg-mark">KG</div>
-      <div class="kg-title">KITTU<br><span>GRAPHICS</span></div>
-      <div class="kg-rule"></div>
-      <div class="kg-subtitle">PRINT • DESIGN • CREATE</div>
-      <div class="kg-services">
-        <span>Digital Print</span><span>Flex Printing</span><span>Branding</span><span>Custom Gifts</span>
-      </div>
+    <div aria-label="Main service categories" class="service-nav">
+     <a href="#corporate">
+      Offset &amp; Digital Printing
+     </a>
+     <a href="#gifts">
+      Corporate Giveaways
+     </a>
+     <a href="#large-format">
+      Large Format Printing
+     </a>
+     <a href="#large-format">
+      Signage &amp; Office Branding
+     </a>
+     <a href="#gifts">
+      Customized Apparel
+     </a>
+     <a href="#catalog">
+      All Products
+     </a>
     </div>
-  </div>
-  <div class="kg-floating-word">PREMIUM PRINTING</div>
-</div>
-
-  <div class="container hero">
-    <div class="hero-content">
-      <div class="eyebrow"><i></i> Professional Printing & Designing</div>
-      <h1>Print your ideas.<br><span>Make them stand out.</span></h1>
-      <p class="hero-text">From creative graphic design to premium printing, Kittu Graphics helps businesses, brands and individuals turn ideas into high-quality printed products.</p>
+    <div class="hero">
+     <div class="hero-copy">
+      <div class="eyebrow">
+       <i>
+       </i>
+       YOUR COMPLETE PRINTING PARTNER
+      </div>
+      <h1>
+       Your complete printing
+       <br/>
+       <em>
+        &amp; branding partner.
+       </em>
+      </h1>
+      <p>
+       Kittu Graphics helps businesses and individuals build a stronger identity with professional printing, customized gifts, signage, packaging, stationery and complete branding solutions.
+      </p>
       <div class="hero-actions">
-        <a class="btn btn-primary" href="#products">Explore Products →</a>
-        <a class="btn btn-outline" href="#contact">Get a Quote</a>
+       <a class="btn btn-orange" href="#catalog">
+        Explore Our Products &nearrow;
+       </a>
+       <a class="btn btn-outline" href="#contact">
+        Request a Quote
+       </a>
       </div>
-    </div>
-  </div>
-</header>
- 
-<main>
-<section class="about" id="about">
-  <div class="container about-grid">
-    <div class="about-copy">
-      <div class="kicker">About Kittu Graphics</div>
-      <h2>Quality printing with a <span>creative touch.</span></h2>
-      <p>Founded in 2017, Kittu Graphics has established itself as a printing and display service provider. We specialize in a diverse range of solutions including Roll-Up Standees, Sign Boards and printing services.</p>
-      <div class="about-list">
-        <div class="about-item"><b>✓</b> Professional Quality</div>
-        <div class="about-item"><b>✓</b> Custom Designs</div>
-        <div class="about-item"><b>✓</b> Fast Service</div>
-        <div class="about-item"><b>✓</b> Business Solutions</div>
+      <div class="hero-trust">
+       <span>
+        ✳ QUALITY PRINTING
+       </span>
+       <span>
+        ✳ CUSTOM SOLUTIONS
+       </span>
+       <span>
+        ✳ PERSONAL SUPPORT
+       </span>
       </div>
-
-</section>
-
-<section class="services-section" id="services">
-  <div class="container">
-    <div class="section-head">
-      <div class="kicker">What We Do</div>
-      <h2>Professional Services for every print need</h2>
-      <p>Reliable design and printing solutions for personal, promotional and business requirements.</p>
+      <div class="hero-proof">
+       <div>
+        <strong>
+         34+
+        </strong>
+        <span>
+         PRODUCT OPTIONS
+        </span>
+       </div>
+       <i>
+       </i>
+       <div>
+        <strong>
+         360&deg;
+        </strong>
+        <span>
+         BRAND SOLUTIONS
+        </span>
+       </div>
+       <i>
+       </i>
+       <div>
+        <strong>
+         1:1
+        </strong>
+        <span>
+         PERSONAL SUPPORT
+        </span>
+       </div>
+      </div>
+     </div>
+     <div class="hero-collage hero-product-slider">
+      <div class="hero-product-tile hero-slide hero-slide">
+       <img alt="Customized mug printing" src="Images/Mug.png"/>
+       <span>
+        Customized Mugs
+       </span>
+      </div>
+      <div class="hero-product-tile hero-slide hero-slide">
+       <img alt="Custom printed T-shirt" src="Images/T-Shirt.png"/>
+       <span>
+        Custom T-Shirts
+       </span>
+      </div>
+      <div class="hero-product-tile hero-slide hero-slide">
+       <img alt="Business card printing" src="Images/Visting Card.png"/>
+       <span>
+        Business Cards
+       </span>
+      </div>
+      <div class="hero-product-tile hero-slide hero-slide">
+       <img alt="Acrylic sign board" src="Images/Acrlic Sign Board.png"/>
+       <span>
+        Acrylic Signage
+       </span>
+       </div>
+      <div class="hero-product-tile hero-slide hero-slide">
+       <img alt="Business card printing" src="Images/Kittu Graphics Sticker Showcase.png"/>
+       <span>
+        Business Cards
+       </span>
+      </div>
+      <div class="hero-product-tile hero-slide hero-slide">
+       <img alt="Business card printing" src="Images/Tag.png"/>
+       <span>
+        Business Cards
+       </span>
+      </div>
+      <div class="hero-product-tile hero-slide hero-slide">
+       <img alt="Business card printing" src="Images/Label.jpeg"/>
+       <span>
+        Business Cards
+       </span>
+      </div>
+      <button aria-label="Previous product" class="hero-slider-arrow hero-slider-prev" type="button">
+       &lsaquo;
+      </button>
+      <button aria-label="Next product" class="hero-slider-arrow hero-slider-next" type="button">
+       &rsaquo;
+      </button>
+      <div aria-label="Product slides" class="hero-slider-dots">
+       <button aria-label="Show product 1" class="hero-slider-dot is-active" type="button">
+       </button>
+       <button aria-label="Show product 2" class="hero-slider-dot" type="button">
+       </button>
+       <button aria-label="Show product 3" class="hero-slider-dot" type="button">
+       </button>
+       <button aria-label="Show product 4" class="hero-slider-dot" type="button">
+       </button>
+      </div>
+     </div>
     </div>
-    <div class="services">
-      <article class="service-card"><div class="icon">✦</div><h3>Graphics Designing</h3><p>Creative designs prepared for your brand, business and promotional needs.</p></article>
-      <article class="service-card"><div class="icon">▣</div><h3>Flex Printing</h3><p>Large-format printing for banners, displays and outdoor promotions.</p></article>
-      <article class="service-card"><div class="icon">▤</div><h3>Digital Printing</h3><p>Sharp, professional prints for marketing and personalized products.</p></article>
-      <article class="service-card"><div class="icon">◈</div><h3>Offset Printing</h3><p>Professional print production for business stationery and bulk requirements.</p></article>
-    </div>
+   </div>
+  </header>
+  <div class="quick-strip">
+   <div class="wrap quick-grid">
+    <span>
+     ✦ DIGITAL &amp; OFFSET PRINTING
+    </span>
+    <span>
+     ✦ CORPORATE GIFTS
+    </span>
+    <span>
+     ✦ SIGNAGE &amp; DISPLAY
+    </span>
+    <span>
+     ✦ CUSTOMIZED PRODUCTS
+    </span>
+   </div>
   </div>
-</section>
-
-<section class="products-section" id="products">
-  <div class="container">
-    <div class="section-head">
-      <div class="kicker">Our Products</div>
-      <h2>Designing & Printing Services</h2>
-      <p>Explore our range of customized products and professional printing solutions.</p>
+  <!-- MAIN CONTENT: Website sections -->
+  <main>
+   
+   <!-- SECTION: rps-trust-band -->
+   <section class="rps-trust-band">
+    <div class="wrap">
+     <span>
+      PRINTING &amp; STATIONERY
+     </span>
+     <i>
+      ✦
+     </i>
+     <span>
+      CORPORATE GIFTS
+     </span>
+     <i>
+      ✦
+     </i>
+     <span>
+      SIGNAGE &amp; DISPLAY
+     </span>
+     <i>
+      ✦
+     </i>
+     <span>
+      CUSTOMIZED PRODUCTS
+     </span>
     </div>
-    <div class="products">
+   </section>
+   
+   <!-- SECTION: about -->
+   <section class="intro about-premium" id="about">
+    <div class="wrap about-grid">
+     <div class="about-logo-panel">
+      <img alt="Kittu Graphics logo" src="Images/kittu-graphics-logo.webp"/>
+      <span>
+       PRINT &bull; DESIGN &bull; CREATE
+      </span>
+     </div>
+     <div class="about-copy">
+      <span class="section-tag">
+       ABOUT KITTU GRAPHICS
+      </span>
+      <h2>
+       Ideas into print.
+       <br/>
+       <em>
+        Brands into identity.
+       </em>
+      </h2>
+      <p>
+       Kittu Graphics is your creative partner for professional printing, graphic designing, customized gifts and display solutions. From business stationery and promotional products to signage and personalized gifts, we help bring your ideas to life with thoughtful design and quality printing.
+      </p>
+      <p>
+       Whether you need one customized product or printing for your business, our team is here to help you choose the right solution.
+      </p>
+      <a class="under-link" href="#contact">
+       Talk to our team &nearrow;
+      </a>
+     </div>
+    </div>
+   </section>
+   
+   <!-- SECTION: service-directory -->
+   <section class="service-directory">
+    <div class="wrap">
+     <div class="directory-heading">
+      <span class="section-tag">
+       EXPLORE OUR SERVICES
+      </span>
+      <h2>
+       Printing &amp; branding
+       <br/>
+       <em>
+        solutions under one roof.
+       </em>
+      </h2>
+     </div>
+     <div class="directory-grid">
+      <a href="#corporate">
+       <b>
+        01
+       </b>
+       <span>
+        Offset &amp; Digital Printing
+       </span>
+       <i>
+        &nearrow;
+       </i>
+      </a>
+      <a href="#gifts">
+       <b>
+        02
+       </b>
+       <span>
+        Corporate Giveaways
+       </span>
+       <i>
+        &nearrow;
+       </i>
+      </a>
+      <a href="#large-format">
+       <b>
+        03
+       </b>
+       <span>
+        Large Format Printing
+       </span>
+       <i>
+        &nearrow;
+       </i>
+      </a>
+      <a href="#large-format">
+       <b>
+        04
+       </b>
+       <span>
+        Signages &amp; Office Branding
+       </span>
+       <i>
+        &nearrow;
+       </i>
+      </a>
+      <a href="#gifts">
+       <b>
+        05
+       </b>
+       <span>
+        Customized Apparel &amp; Gifts
+       </span>
+       <i>
+        &nearrow;
+       </i>
+      </a>
+      <a href="#corporate">
+       <b>
+        06
+       </b>
+       <span>
+        Stationery &amp; Corporate Identity
+       </span>
+       <i>
+        &nearrow;
+       </i>
+      </a>
+     </div>
+    </div>
+   </section>
+   
+   <!-- SECTION: why -->
+   <section class="why">
+    <div class="wrap">
+     <div class="center-heading">
+      <span class="section-tag">
+       WHY CHOOSE KITTU GRAPHICS
+      </span>
+      <h2>
+       Quality you can see.
+       <br/>
+       <em>
+        Service you can trust.
+       </em>
+      </h2>
+      <p>
+       We focus on thoughtful design, dependable production and a smooth experience from enquiry to delivery.
+      </p>
+     </div>
+     <div class="why-grid">
+      <article>
+       <b>
+        01
+       </b>
+       <div class="why-icon">
+        ✦
+       </div>
+       <h3>
+        Professional Quality
+       </h3>
+       <p>
+        Careful printing and finishing to give your brand a polished look.
+       </p>
+      </article>
+      <article>
+       <b>
+        02
+       </b>
+       <div class="why-icon">
+        ◈
+       </div>
+       <h3>
+        Custom Solutions
+       </h3>
+       <p>
+        Products and designs tailored to your ideas, needs and identity.
+       </p>
+      </article>
+      <article>
+       <b>
+        03
+       </b>
+       <div class="why-icon">
+        ◷
+       </div>
+       <h3>
+        Reliable Service
+       </h3>
+       <p>
+        Clear communication and support throughout your print requirement.
+       </p>
+      </article>
+      <article>
+       <b>
+        04
+       </b>
+       <div class="why-icon">
+        ▣
+       </div>
+       <h3>
+        All Under One Roof
+       </h3>
+       <p>
+        Printing, gifts, signage and creative services in one place.
+       </p>
+      </article>
+     </div>
+    </div>
+   </section>
+   
+   <!-- SECTION: category-showcase -->
+   <section class="category-showcase">
+    <div class="wrap">
+     <div class="center-heading">
+      <span class="section-tag">
+       OUR KEY SOLUTIONS
+      </span>
+      <h2>
+       Everything your brand
+       <br/>
+       <em>
+        needs to get noticed.
+       </em>
+      </h2>
+     </div>
+     <div class="feature-grid">
+      <a class="feature feature-one" href="#corporate">
+       <img alt="Business stationery" src="Images/Visting Card.png"/>
+       <span>
+        01 / BUSINESS PRINTING
+       </span>
+       <strong>
+        Corporate Stationery
+        <br/>
+        &amp; Printables
+       </strong>
+       <b>
+        Explore products &nearrow;
+       </b>
+      </a>
+      <a class="feature feature-two" href="#gifts">
+       <img alt="Customized gifts" src="Images/Coprated Gifts.png"/>
+       <span>
+        02 / PROMOTIONAL
+       </span>
+       <strong>
+        Customized Gifts
+        <br/>
+        &amp; Giveaways
+       </strong>
+       <b>
+        Explore products &nearrow;
+       </b>
+      </a>
+      <a class="feature feature-three" href="#large-format">
+       <img alt="Flex banner printing" src="Images/Flex Printing.png"/>
+       <span>
+        03 / LARGE FORMAT
+       </span>
+       <strong>
+        Signage, Banners
+        <br/>
+        &amp; Stickers
+       </strong>
+       <b>
+        Explore products &nearrow;
+       </b>
+      </a>
+      <a class="feature feature-four" href="#gifts">
+       <img alt="Custom apparel" src="Images/T-Shirt.png"/>
+       <span>
+        04 / APPAREL
+       </span>
+       <strong>
+        Customized T-Shirts
+        <br/>
+        &amp; Caps
+       </strong>
+       <b>
+        Explore products &nearrow;
+       </b>
+      </a>
+      <a class="feature feature-five" href="#large-format">
+       <img alt="Acrylic signage" src="Images/Acrlic Sign Board.png"/>
+       <span>
+        05 / BRANDING
+       </span>
+       <strong>
+        Acrylic Signs
+        <br/>
+        &amp; Display
+       </strong>
+       <b>
+        Explore products &nearrow;
+       </b>
+      </a>
+      <a class="feature feature-six" href="#gifts">
+       <img alt="Awards and medals" src="Images/House Name Plate.jpeg"/>
+       <span>
+        06 / RECOGNITION
+       </span>
+       <strong>
+        Awards, Medals
+        <br/>
+        &amp; Recognition
+       </strong>
+       <b>
+        Explore products &nearrow;
+       </b>
+      </a>
+     </div>
+    </div>
+   </section>
+   
+   <!-- SECTION: branding-services -->
+   <section class="extra-services" id="branding-services">
+    <div class="wrap">
+     <div class="center-heading">
+      <span class="section-tag">
+       MORE BRANDING SERVICES
+      </span>
+      <h2>
+       Make your business
+       <em>
+        stand out everywhere.
+       </em>
+      </h2>
+      <p>
+       Complete branding support for shops, offices, vehicles and teams.
+      </p>
+     </div>
+     <div class="extra-services-grid">
+      <a class="extra-service-card" href="#gifts">
+       <span class="extra-service-number">
+        01
+       </span>
+       <span class="extra-service-icon">
+        ▣
+       </span>
+       <h3>
+        Printing & Packaging
+       </h3>
+       <p>
+        Boxes, labels, stickers and product packaging.
+       </p>
+       <b>
+        Explore service &nearrow;
+       </b>
+      </a>
+      <a class="extra-service-card" href="#large-format">
+       <span class="extra-service-number">
+        02
+       </span>
+       <span class="extra-service-icon">
+        ▰
+       </span>
+       <h3>
+        Promotional Products
+       </h3>
+       <p>
+       Mouse pads, wristbands, keychains and giveaways.
+       </p>
+       <b>
+        Explore service &nearrow;
+       </b>
+      </a>
+      <a class="extra-service-card" href="#large-format">
+       <span class="extra-service-number">
+        03
+       </span>
+       <span class="extra-service-icon">
+        ◇
+       </span>
+       <h3>
+        Shop & Retail Branding
+       </h3>
+       <p>
+        Shop graphics, counter branding and retail displays.
+       </p>
+       <b>
+        Explore service &nearrow;
+       </b>
+      </a>
+      <a class="extra-service-card" href="#large-format">
+       <span class="extra-service-number">
+        04
+       </span>
+       <span class="extra-service-icon">
+        ▤
+       </span>
+       <h3>
+        Office Branding
+       </h3>
+       <p>
+        Wall graphics, glass films and office signage.
+       </p>
+       <b>
+        Explore service &nearrow;
+       </b>
+      </a>
+      <a class="extra-service-card" href="#large-format">
+       <span class="extra-service-number">
+        05
+       </span>
+       <span class="extra-service-icon">
+        ▦
+       </span>
+       <h3>
+        Event & Exhibition Branding
+       </h3>
+       <p>
+        Backdrops, standees, banners and stall branding.
+       </p>
+       <b>
+        Explore service &nearrow;
+       </b>
+      </a>
+      <a class="extra-service-card" href="#large-format">
+       <span class="extra-service-number">
+        06
+       </span>
+       <span class="extra-service-icon">
+        ♧
+       </span>
+       <h3>
+        Outdoor Advertising
+       </h3>
+       <p>
+        Flex banners, hoardings, glow signs and displays.
+       </p>
+       <b>
+        Explore service &nearrow;
+       </b>
+      </a>
+     </div>
+    </div>
+   </section>
+   
+   <!-- SECTION: catalog -->
+   <section class="catalog" id="catalog">
+    <div class="wrap">
+     <div class="catalog-title">
+      <div>
+       <span class="section-tag">
+        BROWSE OUR COLLECTION
+       </span>
+       <h2>
+        Products for every
+        <br/>
+        <em>
+         printing need.
+        </em>
+       </h2>
+      </div>
       
-        <article class="product-card">
-          <div class="product-image">
-            <img src="https://i.postimg.cc/66vgNFyt/Kittu-Graphics-Branded-Ceramic-Mug.png" alt="Custom Mug" loading="lazy">
-          </div>
-          <div class="product-info">
-            <h3>Custom Mug</h3>
-            <span>Custom printing available</span>
-          </div>
-        </article>
-
-        <article class="product-card">
-          <div class="product-image">
-            <img src="https://i.postimg.cc/s2CCkyJD/Kittu-Graphics-Teal-Logo-T-Shirt-Mockup.png" alt="Printed T-shirt" loading="lazy">
-          </div>
-          <div class="product-info">
-            <h3>Printed T-shirt</h3>
-            <span>Custom printing available</span>
-          </div>
-        </article>
-
-        <article class="product-card">
-          <div class="product-image">
-            <img src="https://i.postimg.cc/RVvkQXZB/Kittu-Graphics-Golden-Logo-Cap.png" alt="Cap Printing" loading="lazy">
-          </div>
-          <div class="product-info">
-            <h3>Cap Printing</h3>
-            <span>Custom printing available</span>
-          </div>
-        </article>
-
-        <article class="product-card">
-          <div class="product-image">
-            <img src="https://i.postimg.cc/0yX1NDxQ/Kittu-Graphics-Pen-Trio.png" alt="Custom Pen" loading="lazy">
-          </div>
-          <div class="product-info">
-            <h3>Custom Pen</h3>
-            <span>Custom printing available</span>
-          </div>
-        </article>
-
-        <article class="product-card">
-          <div class="product-image">
-            <img src="https://i.postimg.cc/25KD6vQc/Kittu-Graphics-Sports-Bottle-Mockup.png" alt="Custom Bottle" loading="lazy">
-          </div>
-          <div class="product-info">
-            <h3>Custom Bottle</h3>
-            <span>Custom printing available</span>
-          </div>
-        </article>
-
-        <article class="product-card">
-          <div class="product-image">
-            <img src="https://i.postimg.cc/3JMgPcv5/Kittu-Graphics-Logo-Keychain.png" alt="Key Chain" loading="lazy">
-          </div>
-          <div class="product-info">
-            <h3>Key Chain</h3>
-            <span>Custom printing available</span>
-          </div>
-        </article>
-
-        <article class="product-card">
-          <div class="product-image">
-            <img src="https://i.postimg.cc/NMHKDQbT/Kittu-Graphics-Business-Card-Mockup.png" alt="Business Cards" loading="lazy">
-          </div>
-          <div class="product-info">
-            <h3>Business Cards</h3>
-            <span>Custom printing available</span>
-          </div>
-        </article>
-
-        <article class="product-card">
-          <div class="product-image">
-            <img src="https://i.postimg.cc/3J7ZkqJC/Kittu-Graphics-ATM-Card-Pouch-Mockup.png" alt="Atm Pouch" loading="lazy">
-          </div>
-          <div class="product-info">
-            <h3>Atm Pouch</h3>
-            <span>Custom printing available</span>
-          </div>
-        </article>
-
-        <article class="product-card">
-          <div class="product-image">
-            <img src="https://i.postimg.cc/YCgtCkMx/Wide-Format-Printer-Printing-Kittu-Graphics-Banner.png" alt="Flex Banner" loading="lazy">
-          </div>
-          <div class="product-info">
-            <h3>Flex Banner</h3>
-            <span>Custom printing available</span>
-          </div>
-        </article>
-
-        <article class="product-card">
-          <div class="product-image">
-            <img src="https://i.postimg.cc/KzQGhNxy/Kittu-Graphics-Vinyl-Printing-Studio.png" alt="Vinyl Printing" loading="lazy">
-          </div>
-          <div class="product-info">
-            <h3>Vinyl Printing</h3>
-            <span>Custom printing available</span>
-          </div>
-        </article>
-
-        <article class="product-card">
-          <div class="product-image">
-            <img src="https://i.postimg.cc/qqM7NFjt/Kittu-Graphics-Perforated-Window-Sign.png" alt="One Way Vision" loading="lazy">
-          </div>
-          <div class="product-info">
-            <h3>One Way Vision</h3>
-            <span>Custom printing available</span>
-          </div>
-        </article>
-
-        <article class="product-card">
-          <div class="product-image">
-            <img src="https://i.postimg.cc/jjwP5DLx/Kittu-Graphics-Acrylic-Wall-Sign.png" alt="Acrylic Sign Board" loading="lazy">
-          </div>
-          <div class="product-info">
-            <h3>Acrylic Sign Board</h3>
-            <span>Custom printing available</span>
-          </div>
-        </article>
-
-        <article class="product-card">
-          <div class="product-image">
-            <img src="https://i.postimg.cc/fWXCCrWN/Kittu-Graphics-Sticker-Showcase.png" alt="Stickers" loading="lazy">
-          </div>
-          <div class="product-info">
-            <h3>Stickers</h3>
-            <span>Custom printing available</span>
-          </div>
-        </article>
-
-        <article class="product-card">
-          <div class="product-image">
-            <img src="https://i.postimg.cc/wT8fdd4B/Woven-Kittu-Graphics-Label-Collection.png" alt="Label" loading="lazy">
-          </div>
-          <div class="product-info">
-            <h3>Label</h3>
-            <span>Custom printing available</span>
-          </div>
-        </article>
-
-        <article class="product-card">
-          <div class="product-image">
-            <img src="https://i.postimg.cc/9z3ttbv0/Whats-App-Image-2026-03-16-at-18-51-56.jpg" alt="Tag" loading="lazy">
-          </div>
-          <div class="product-info">
-            <h3>Tag</h3>
-            <span>Custom printing available</span>
-          </div>
-        </article>
-
-        <article class="product-card">
-          <div class="product-image">
-            <img src="https://i.postimg.cc/9Fy6ys25/Kittu-Graphics-Flyer-Printing-Brochure.png" alt="Flyers" loading="lazy">
-          </div>
-          <div class="product-info">
-            <h3>Flyers</h3>
-            <span>Custom printing available</span>
-          </div>
-        </article>
-
-        <article class="product-card">
-          <div class="product-image">
-            <img src="https://i.postimg.cc/nVj4nR8S/61Ju337ki-IL.jpg" alt="Letter Head" loading="lazy">
-          </div>
-          <div class="product-info">
-            <h3>Letter Head</h3>
-            <span>Custom printing available</span>
-          </div>
-        </article>
-
-        <article class="product-card">
-          <div class="product-image">
-            <img src="https://i.postimg.cc/8c8HDhHK/Kittu-Graphics-Envelope-Mockup.png" alt="Envelope" loading="lazy">
-          </div>
-          <div class="product-info">
-            <h3>Envelope</h3>
-            <span>Custom printing available</span>
-          </div>
-        </article>
-
-        <article class="product-card">
-          <div class="product-image">
-            <img src="https://i.postimg.cc/02MtTy0L/Kittu-Graphics-Pin-Badge-Showcase.png" alt="Badge" loading="lazy">
-          </div>
-          <div class="product-info">
-            <h3>Badge</h3>
-            <span>Custom printing available</span>
-          </div>
-        </article>
-
-        <article class="product-card">
-          <div class="product-image">
-            <img src="https://i.postimg.cc/3x5ngrT2/Whats-App-Image-2026-03-16-at-18-54-51.jpg" alt="Stamp" loading="lazy">
-          </div>
-          <div class="product-info">
-            <h3>Stamp</h3>
-            <span>Custom printing available</span>
-          </div>
-        </article>
-
-        <article class="product-card">
-          <div class="product-image">
-            <img src="https://i.postimg.cc/vmHT7JjH/Whats-App-Image-2026-03-18-at-14-23-49.jpg" alt="Wedding Cards" loading="lazy">
-          </div>
-          <div class="product-info">
-            <h3>Wedding Cards</h3>
-            <span>Custom printing available</span>
-          </div>
-        </article>
-
-        <article class="product-card">
-          <div class="product-image">
-            <img src="https://i.postimg.cc/VvxLKNzj/Kittu-Graphics-Identity-Card-Mockup.png" alt="Identity Card" loading="lazy">
-          </div>
-          <div class="product-info">
-            <h3>Identity Card</h3>
-            <span>Custom printing available</span>
-          </div>
-        </article>
-
-        <article class="product-card">
-          <div class="product-image">
-            <img src="https://i.postimg.cc/pXg1cC2c/Kittu-Graphics-Branded-Lanyard-Mockup.png" alt="Lanyard" loading="lazy">
-          </div>
-          <div class="product-info">
-            <h3>Lanyard</h3>
-            <span>Custom printing available</span>
-          </div>
-        </article>
-
-        <article class="product-card">
-          <div class="product-image">
-            <img src="https://i.postimg.cc/3JWVq5Rw/Whats-App-Image-2026-03-21-at-18-17-25.jpg" alt="Wall Calendar" loading="lazy">
-          </div>
-          <div class="product-info">
-            <h3>Wall Calendar</h3>
-            <span>Custom printing available</span>
-          </div>
-        </article>
-
-        <article class="product-card">
-          <div class="product-image">
-            <img src="https://i.postimg.cc/wBT4bcfn/Kittu-Graphics-January-2027-Calendar.png" alt="Table Calendar" loading="lazy">
-          </div>
-          <div class="product-info">
-            <h3>Table Calendar</h3>
-            <span>Custom printing available</span>
-          </div>
-        </article>
-
-        <article class="product-card">
-          <div class="product-image">
-            <img src="https://i.postimg.cc/bw3fJv4K/Kittu-Graphics-Branded-Printing-Tote.png" alt="Carry Bag" loading="lazy">
-          </div>
-          <div class="product-info">
-            <h3>Carry Bag</h3>
-            <span>Custom printing available</span>
-          </div>
-        </article>
-
-        <article class="product-card">
-          <div class="product-image">
-            <img src="https://i.postimg.cc/mkcwWmCH/Kittu-Graphics-Print-Solutions-Banner.png" alt="Rollup Standee" loading="lazy">
-          </div>
-          <div class="product-info">
-            <h3>Rollup Standee</h3>
-            <span>Custom printing available</span>
-          </div>
-        </article>
-
-        <article class="product-card">
-          <div class="product-image">
-            <img src="https://i.postimg.cc/mkbLNwfP/bill-book-printing-by-eprinton-01.jpg" alt="Bill Book" loading="lazy">
-          </div>
-          <div class="product-info">
-            <h3>Bill Book</h3>
-            <span>Custom printing available</span>
-          </div>
-        </article>
-
-        <article class="product-card">
-          <div class="product-image">
-            <img src="https://i.postimg.cc/nhCw05bH/Luxury-Kittu-Graphics-Diary-Mockup.png" alt="Diary" loading="lazy">
-          </div>
-          <div class="product-info">
-            <h3>Diary</h3>
-            <span>Custom printing available</span>
-          </div>
-        </article>
-
-        <article class="product-card">
-          <div class="product-image">
-            <img src="https://i.postimg.cc/jjw3bdTL/Kittu-Graphics-Tri-Fold-Brochure.png" alt="Broucher" loading="lazy">
-          </div>
-          <div class="product-info">
-            <h3>Broucher</h3>
-            <span>Custom printing available</span>
-          </div>
-        </article>
-
-        <article class="product-card">
-          <div class="product-image">
-            <img src="https://i.postimg.cc/T1psyHcn/Kittu-Graphics-Pamphlet-Printing-Mockup.png" alt="Pamphlet" loading="lazy">
-          </div>
-          <div class="product-info">
-            <h3>Pamphlet</h3>
-            <span>Custom printing available</span>
-          </div>
-        </article>
-
-        <article class="product-card">
-          <div class="product-image">
-            <img src="https://i.postimg.cc/qRY9kLxz/Rajput-House-Golden-Plaque.png" alt="Pamphlet" loading="lazy">
-          </div>
-          <div class="product-info">
-            <h3>House Name Plate</h3>
-            <span>Custom printing available</span>
-          </div>
-        </article>
-
-        <article class="product-card">
-          <div class="product-image">
-            <img src="https://i.postimg.cc/3rZwp24c/Gold-KG-Kittu-Graphics-Medal.png" alt="Pamphlet" loading="lazy">
-          </div>
-          <div class="product-info">
-            <h3>Medal</h3>
-            <span>Custom printing available</span>
-          </div>
-        </article>
-
-        <article class="product-card">
-          <div class="product-image">
-            <img src="https://i.postimg.cc/HW3pjHRP/Kittu-Graphics-Gold-Star-Award.png" alt="Pamphlet" loading="lazy">
-          </div>
-          <div class="product-info">
-            <h3>Crystal Award</h3>
-            <span>Custom printing available</span>
-          </div>
-        </article>
-
-    </div>
-  </div>
-</section>
-
-
-<section class="contact-section" id="contact">
-  <div class="container">
-    <div class="section-head">
-      <div class="kicker">Contact Kittu Graphics</div>
-      <h2>Grow Your Business With <span style="color:var(--primary)">Kittu Graphics</span></h2>
-      <p>Have a printing or designing requirement? Send us your details and we'll get back to you.</p>
-    </div>
-
-    <div class="contact-grid">
-      <div class="contact-info">
-        <div class="contact-card">
-          <div class="contact-icon">☎</div>
-          <div><strong>Call Us</strong><a href="tel:+919123203897">+91 9123203897</a></div>
-        </div>
-        <div class="contact-card">
-          <div class="contact-icon">✉</div>
-          <div><strong>Email</strong><a href="mailto:kittugraphics97@gmail.com">kittugraphics97@gmail.com</a></div>
-        </div>
-        <div class="contact-card">
-          <div class="contact-icon">⌖</div>
-          <div><strong>Location</strong><span>Mohan Garden, New Delhi</span></div>
-        </div>
-        <a class="whatsapp-contact" href="https://wa.me/919123203897" target="_blank" rel="noopener">
-          <span>💬</span> Chat on WhatsApp
-        </a>
+     </div>
+     <div class="catalog-toolbar">
+      <div aria-label="Filter products" class="filter-pills" role="group">
+       <button class="filter-pill active" data-filter="all" type="button">
+        All products
+       </button>
+       <button class="filter-pill" data-filter="corporate" type="button">
+        Business printing
+       </button>
+       <button class="filter-pill" data-filter="gifts" type="button">
+        Gifts &amp; apparel
+       </button>
+       <button class="filter-pill" data-filter="large-format" type="button">
+        Signage &amp; display
+       </button>
       </div>
-
-      <form class="contact-form" onsubmit="return submitContactForm(event)">
-        <div class="form-row">
-          <label>Name<input type="text" name="name" placeholder="Your name" required></label>
-          <label>Phone<input type="tel" name="phone" placeholder="Your phone number" required></label>
+      <span class="catalog-count" id="catalog-count">
+       34+ products to explore
+      </span>
+     </div>
+     <div class="catalog-group" id="corporate">
+      <div class="group-head">
+       <h3>
+        Stationery &amp; Corporate Printing
+       </h3>
+       <a href="#contact">
+        Need a custom size? Get a quote &nearrow;
+       </a>
+      </div>
+      <div class="product-grid">
+       <article class="product-card">
+        <a class="product-img" href="Images/Visting Card.png" rel="noopener" target="_blank">
+         <img alt="Business Cards" loading="lazy" src="Images/Visting Card.png"/>
+        </a>
+        <div class="product-meta">
+         <small>
+          MADE TO ORDER
+         </small>
+         <h3>
+          Business Cards
+         </h3>
+         <a href="https://wa.me/919123203897?text=Hello%20Kittu%20Graphics%2C%20please%20share%20details%20and%20price%20for%20Business%20Cards." rel="noopener" target="_blank">
+          Get a quote
+          <b>
+           &nearrow;
+          </b>
+         </a>
         </div>
-        <label>Email<input type="email" name="email" placeholder="Your email address"></label>
-        <label>What do you need?<select name="service">
-          <option>Graphics Designing</option>
-          <option>Flex Printing</option>
-          <option>Digital Printing</option>
-          <option>Offset Printing</option>
-          <option>Custom Gifts</option>
-          <option>House Name Plate</option>
-          <option>Other</option>
-        </select></label>
-        <label>Message<textarea name="message" rows="5" placeholder="Tell us about your project..." required></textarea></label>
-        <button class="btn btn-primary" type="submit">Send Enquiry →</button>
-        <small id="contact-status"></small>
-      </form>
+       </article>
+       <article class="product-card">
+        <a class="product-img" href="Images/Tag.png" rel="noopener" target="_blank">
+         <img alt="Tag" loading="lazy" src="Images/Tag.png"/>
+        </a>
+        <div class="product-meta">
+         <small>
+          MADE TO ORDER
+         </small>
+         <h3>
+          Tag
+         </h3>
+         <a href="https://wa.me/919123203897?text=Hello%20Kittu%20Graphics%2C%20please%20share%20details%20and%20price%20for%20Tag." rel="noopener" target="_blank">
+          Get a quote
+          <b>
+           &nearrow;
+          </b>
+         </a>
+        </div>
+       </article>
+       <article class="product-card">
+        <a class="product-img" href="Images/Flyers.png" rel="noopener" target="_blank">
+         <img alt="Flyers" loading="lazy" src="Images/Flyers.png"/>
+        </a>
+        <div class="product-meta">
+         <small>
+          MADE TO ORDER
+         </small>
+         <h3>
+          Flyers
+         </h3>
+         <a href="https://wa.me/919123203897?text=Hello%20Kittu%20Graphics%2C%20please%20share%20details%20and%20price%20for%20Flyers." rel="noopener" target="_blank">
+          Get a quote
+          <b>
+           &nearrow;
+          </b>
+         </a>
+        </div>
+       </article>
+       <article class="product-card">
+        <a class="product-img" href="Images/Letter Head.png" rel="noopener" target="_blank">
+         <img alt="Letter Head" loading="lazy" src="Images/Letter Head.png"/>
+        </a>
+        <div class="product-meta">
+         <small>
+          MADE TO ORDER
+         </small>
+         <h3>
+          Letter Head
+         </h3>
+         <a href="https://wa.me/919123203897?text=Hello%20Kittu%20Graphics%2C%20please%20share%20details%20and%20price%20for%20Letter%20Head." rel="noopener" target="_blank">
+          Get a quote
+          <b>
+           &nearrow;
+          </b>
+         </a>
+        </div>
+       </article>
+       <article class="product-card">
+        <a class="product-img" href="Images/Envelope.png" rel="noopener" target="_blank">
+         <img alt="Envelope" loading="lazy" src="Images/Envelope.png"/>
+        </a>
+        <div class="product-meta">
+         <small>
+          MADE TO ORDER
+         </small>
+         <h3>
+          Envelope
+         </h3>
+         <a href="https://wa.me/919123203897?text=Hello%20Kittu%20Graphics%2C%20please%20share%20details%20and%20price%20for%20Envelope." rel="noopener" target="_blank">
+          Get a quote
+          <b>
+           &nearrow;
+          </b>
+         </a>
+        </div>
+       </article>
+       <article class="product-card">
+        <a class="product-img" href="Images/Badge.png" rel="noopener" target="_blank">
+         <img alt="Badge" loading="lazy" src="Images/Badge.png"/>
+        </a>
+        <div class="product-meta">
+         <small>
+          MADE TO ORDER
+         </small>
+         <h3>
+          Badge
+         </h3>
+         <a href="https://wa.me/919123203897?text=Hello%20Kittu%20Graphics%2C%20please%20share%20details%20and%20price%20for%20Badge." rel="noopener" target="_blank">
+          Get a quote
+          <b>
+           &nearrow;
+          </b>
+         </a>
+        </div>
+       </article>
+        <!-- STICKER PRODUCT 1: Die-cut custom stickers -->
+       <article class="product-card">
+        <a class="product-img" href="Images/Kittu Graphics Sticker Showcase.png" target="_blank" rel="noopener">
+         <img alt="Custom die-cut sticker designs" loading="lazy" src="Images/Kittu Graphics Sticker Showcase.png"/>
+        </a>
+        <div class="product-meta">
+         <small>MADE TO ORDER</small>
+         <h3>Die Cut Sticker</h3>
+         <a href="https://wa.me/919123203897?text=Hello%20Kittu%20Graphics%2C%20please%20share%20details%20and%20price%20for%20Die-Cut%20Stickers." rel="noopener" target="_blank">Get a quote <b>&nearrow;</b></a>
+        </div>
+       </article>
+       <!-- STICKER PRODUCT 2: Dome Sticker -->
+       <article class="product-card">
+        <a class="product-img" href="Images/Dome stickers.jpeg" target="_blank" rel="noopener">
+         <img alt="Printed product label stickers and rolls" loading="lazy" src="Images/Dome stickers.jpeg"/>
+        </a>
+        <div class="product-meta">
+         <small>MADE TO ORDER</small>
+         <h3>Dome Sticker</h3>
+         <a href="https://wa.me/919123203897?text=Hello%20Kittu%20Graphics%2C%20please%20share%20details%20and%20price%20for%20Printed%20Label%20Stickers." rel="noopener" target="_blank">Get a quote <b>&nearrow;</b></a>
+        </div>
+       </article>
+       <!-- STICKER PRODUCT 3: Foil Sticker -->
+       <article class="product-card">
+        <a class="product-img" href="Images/Foil stickers.jpeg" target="_blank" rel="noopener">
+         <img alt="Holographic and transparent stickers" loading="lazy" src="Images/Foil stickers.jpeg"/>
+        </a>
+        <div class="product-meta">
+         <small>MADE TO ORDER</small>
+         <h3>Foil Sticker</h3>
+         <a href="https://wa.me/919123203897?text=Hello%20Kittu%20Graphics%2C%20please%20share%20details%20and%20price%20for%20Holographic%20Stickers." rel="noopener" target="_blank">Get a quote <b>&nearrow;</b></a>
+        </div>
+       </article>
+       <article class="product-card">
+        <a class="product-img" href="Images/Label.jpeg" rel="noopener" target="_blank">
+         <img alt="Label" loading="lazy" src="Images/Label.jpeg"/>
+        </a>
+        <div class="product-meta">
+         <small>
+          MADE TO ORDER
+         </small>
+         <h3>
+          Label
+         </h3>
+         <a href="https://wa.me/919123203897?text=Hello%20Kittu%20Graphics%2C%20please%20share%20details%20and%20price%20for%20Label." rel="noopener" target="_blank">
+          Get a quote
+          <b>
+           &nearrow;
+          </b>
+         </a>
+        </div>
+       </article>
+       </article>
+       <article class="product-card">
+        <a class="product-img" href="Images/Vechical Branding.png" rel="noopener" target="_blank">
+         <img alt="Badge" loading="lazy" src="Images/Vechical Branding.png"/>
+        </a>
+        <div class="product-meta">
+         <small>
+          MADE TO ORDER
+         </small>
+         <h3>
+          Vehicle Branding
+         </h3>
+         <a href="https://wa.me/919123203897?text=Hello%20Kittu%20Graphics%2C%20please%20share%20details%20and%20price%20for%20Badge." rel="noopener" target="_blank">
+          Get a quote
+          <b>
+           &nearrow;
+          </b>
+         </a>
+        </div>
+       </article>
+       <article class="product-card">
+        <a class="product-img" href="https://i.postimg.cc/3x5ngrT2/Whats-App-Image-2026-03-16-at-18-54-51.jpg" rel="noopener" target="_blank">
+         <img alt="Stamp" loading="lazy" src="https://i.postimg.cc/3x5ngrT2/Whats-App-Image-2026-03-16-at-18-54-51.jpg"/>
+        </a>
+        <div class="product-meta">
+         <small>
+          MADE TO ORDER
+         </small>
+         <h3>
+          Stamp
+         </h3>
+         <a href="https://wa.me/919123203897?text=Hello%20Kittu%20Graphics%2C%20please%20share%20details%20and%20price%20for%20Stamp." rel="noopener" target="_blank">
+          Get a quote
+          <b>
+           &nearrow;
+          </b>
+         </a>
+        </div>
+       </article>
+       <article class="product-card">
+        <a class="product-img" href="https://i.postimg.cc/vmHT7JjH/Whats-App-Image-2026-03-18-at-14-23-49.jpg" rel="noopener" target="_blank">
+         <img alt="Wedding Cards" loading="lazy" src="https://i.postimg.cc/vmHT7JjH/Whats-App-Image-2026-03-18-at-14-23-49.jpg"/>
+        </a>
+        <div class="product-meta">
+         <small>
+          MADE TO ORDER
+         </small>
+         <h3>
+          Wedding Cards
+         </h3>
+         <a href="https://wa.me/919123203897?text=Hello%20Kittu%20Graphics%2C%20please%20share%20details%20and%20price%20for%20Wedding%20Cards." rel="noopener" target="_blank">
+          Get a quote
+          <b>
+           &nearrow;
+          </b>
+         </a>
+        </div>
+       </article>
+       <article class="product-card">
+        <a class="product-img" href="Images/Identity Card.png" rel="noopener" target="_blank">
+         <img alt="Identity Card" loading="lazy" src="Images/Identity Card.png"/>
+        </a>
+        <div class="product-meta">
+         <small>
+          MADE TO ORDER
+         </small>
+         <h3>
+          Identity Card
+         </h3>
+         <a href="https://wa.me/919123203897?text=Hello%20Kittu%20Graphics%2C%20please%20share%20details%20and%20price%20for%20Identity%20Card." rel="noopener" target="_blank">
+          Get a quote
+          <b>
+           &nearrow;
+          </b>
+         </a>
+        </div>
+       </article>
+       <article class="product-card">
+        <a class="product-img" href="Images/Lanyard.png" rel="noopener" target="_blank">
+         <img alt="Lanyard" loading="lazy" src="Images/Lanyard.png"/>
+        </a>
+        <div class="product-meta">
+         <small>
+          MADE TO ORDER
+         </small>
+         <h3>
+          Lanyard
+         </h3>
+         <a href="https://wa.me/919123203897?text=Hello%20Kittu%20Graphics%2C%20please%20share%20details%20and%20price%20for%20Lanyard." rel="noopener" target="_blank">
+          Get a quote
+          <b>
+           &nearrow;
+          </b>
+         </a>
+        </div>
+       </article>
+       <article class="product-card">
+        <a class="product-img" href="Images/Steel Name Plate.png" rel="noopener" target="_blank">
+         <img alt="Corporated Gifts" loading="lazy" src="Images/Steel Name Plate.png"/>
+        </a>
+        <div class="product-meta">
+         <small>
+          MADE TO ORDER
+         </small>
+         <h3>
+          Corporated Gifts
+         </h3>
+         <a href="https://wa.me/919123203897?text=Hello%20Kittu%20Graphics%2C%20please%20share%20details%20and%20price%20for%20Wall%20Calendar." rel="noopener" target="_blank">
+          Get a quote
+          <b>
+           &nearrow;
+          </b>
+         </a>
+        </div>
+       </article>
+       <article class="product-card">
+        <a class="product-img" href="Images/Calender.png" rel="noopener" target="_blank">
+         <img alt="Table Calendar" loading="lazy" src="Images/Calender.png"/>
+        </a>
+        <div class="product-meta">
+         <small>
+          MADE TO ORDER
+         </small>
+         <h3>
+          Table Calendar
+         </h3>
+         <a href="https://wa.me/919123203897?text=Hello%20Kittu%20Graphics%2C%20please%20share%20details%20and%20price%20for%20Table%20Calendar." rel="noopener" target="_blank">
+          Get a quote
+          <b>
+           &nearrow;
+          </b>
+         </a>
+        </div>
+       </article>
+       <article class="product-card">
+        <a class="product-img" href="Images/Bill Book.png" rel="noopener" target="_blank">
+         <img alt="Bill Book" loading="lazy" src="Images/Bill Book.png"/>
+        </a>
+        <div class="product-meta">
+         <small>
+          MADE TO ORDER
+         </small>
+         <h3>
+          Bill Book
+         </h3>
+         <a href="https://wa.me/919123203897?text=Hello%20Kittu%20Graphics%2C%20please%20share%20details%20and%20price%20for%20Bill%20Book." rel="noopener" target="_blank">
+          Get a quote
+          <b>
+           &nearrow;
+          </b>
+         </a>
+        </div>
+       </article>
+       <article class="product-card">
+        <a class="product-img" href="Images/Diary.jpeg" rel="noopener" target="_blank">
+         <img alt="Diary" loading="lazy" src="Images/Diary.jpeg"/>
+        </a>
+        <div class="product-meta">
+         <small>
+          MADE TO ORDER
+         </small>
+         <h3>
+          Diary
+         </h3>
+         <a href="https://wa.me/919123203897?text=Hello%20Kittu%20Graphics%2C%20please%20share%20details%20and%20price%20for%20Diary." rel="noopener" target="_blank">
+          Get a quote
+          <b>
+           &nearrow;
+          </b>
+         </a>
+        </div>
+       </article>
+       <article class="product-card">
+        <a class="product-img" href="Images/Brochure.png" rel="noopener" target="_blank">
+         <img alt="Broucher" loading="lazy" src="Images/Brochure.png"/>
+        </a>
+        <div class="product-meta">
+         <small>
+          MADE TO ORDER
+         </small>
+         <h3>
+          Broucher
+         </h3>
+         <a href="https://wa.me/919123203897?text=Hello%20Kittu%20Graphics%2C%20please%20share%20details%20and%20price%20for%20Broucher." rel="noopener" target="_blank">
+          Get a quote
+          <b>
+           &nearrow;
+          </b>
+         </a>
+        </div>
+       </article>
+       <article class="product-card">
+        <a class="product-img" href="Images/Pamphlet.png" rel="noopener" target="_blank">
+         <img alt="Pamphlet" loading="lazy" src="Images/Pamphlet.png"/>
+        </a>
+        <div class="product-meta">
+         <small>
+          MADE TO ORDER
+         </small>
+         <h3>
+          Pamphlet
+         </h3>
+         <a href="https://wa.me/919123203897?text=Hello%20Kittu%20Graphics%2C%20please%20share%20details%20and%20price%20for%20Pamphlet." rel="noopener" target="_blank">
+          Get a quote
+          <b>
+           &nearrow;
+          </b>
+         </a>
+        </div>
+       </article>
+      </div>
+     </div>
+     <div class="catalog-group" id="gifts">
+      <div class="group-head">
+       <h3>
+        Corporate Gifts &amp; Customized Products
+       </h3>
+       <a href="#contact">
+        Personalize your order &nearrow;
+       </a>
+      </div>
+      <div class="product-grid">
+         </article>
+       <article class="product-card">
+        <a class="product-img" href="Images/Coprated Gifts.png" rel="noopener" target="_blank">
+         <img alt="Corporated Gifts" loading="lazy" src="Images/Coprated Gifts.png"/>
+        </a>
+        <div class="product-meta">
+         <small>
+          MADE TO ORDER
+         </small>
+         <h3>
+          Corporated Gifts
+         </h3>
+         <a href="https://wa.me/919123203897?text=Hello%20Kittu%20Graphics%2C%20please%20share%20details%20and%20price%20for%20Wall%20Calendar." rel="noopener" target="_blank">
+          Get a quote
+          <b>
+           &nearrow;
+          </b>
+         </a>
+        </div>
+       </article>
+        </article>
+       <article class="product-card">
+        <a class="product-img" href="Images/Packaging.png" rel="noopener" target="_blank">
+         <img alt="Corporated Gifts" loading="lazy" src="Images/Packaging.png"/>
+        </a>
+        <div class="product-meta">
+         <small>
+          MADE TO ORDER
+         </small>
+         <h3>
+          Packaging
+         </h3>
+         <a href="https://wa.me/919123203897?text=Hello%20Kittu%20Graphics%2C%20please%20share%20details%20and%20price%20for%20Wall%20Calendar." rel="noopener" target="_blank">
+          Get a quote
+          <b>
+           &nearrow;
+          </b>
+         </a>
+        </div>
+       </article>
+       <article class="product-card">
+        <a class="product-img" href="Images/Mug.png" rel="noopener" target="_blank">
+         <img alt="Custom Mug" loading="lazy" src="Images/Mug.png"/>
+        </a>
+        <div class="product-meta">
+         <small>
+          MADE TO ORDER
+         </small>
+         <h3>
+          Custom Mug
+         </h3>
+         <a href="https://wa.me/919123203897?text=Hello%20Kittu%20Graphics%2C%20please%20share%20details%20and%20price%20for%20Custom%20Mug." rel="noopener" target="_blank">
+          Get a quote
+          <b>
+           &nearrow;
+          </b>
+         </a>
+        </div>
+       </article>
+       <article class="product-card">
+        <a class="product-img" href="Images/T-Shirt.png" rel="noopener" target="_blank">
+         <img alt="Printed T-shirt" loading="lazy" src="Images/T-Shirt.png"/>
+        </a>
+        <div class="product-meta">
+         <small>
+          MADE TO ORDER
+         </small>
+         <h3>
+          Printed T-shirt
+         </h3>
+         <a href="https://wa.me/919123203897?text=Hello%20Kittu%20Graphics%2C%20please%20share%20details%20and%20price%20for%20Printed%20T-shirt." rel="noopener" target="_blank">
+          Get a quote
+          <b>
+           &nearrow;
+          </b>
+         </a>
+        </div>
+       </article>
+       <article class="product-card">
+        <a class="product-img" href="Images/Cap.png" rel="noopener" target="_blank">
+         <img alt="Cap Printing" loading="lazy" src="Images/Cap.png"/>
+        </a>
+        <div class="product-meta">
+         <small>
+          MADE TO ORDER
+         </small>
+         <h3>
+          Cap Printing
+         </h3>
+         <a href="https://wa.me/919123203897?text=Hello%20Kittu%20Graphics%2C%20please%20share%20details%20and%20price%20for%20Cap%20Printing." rel="noopener" target="_blank">
+          Get a quote
+          <b>
+           &nearrow;
+          </b>
+         </a>
+        </div>
+       </article>
+       <article class="product-card">
+        <a class="product-img" href="Images/Pen.png" rel="noopener" target="_blank">
+         <img alt="Custom Pen" loading="lazy" src="Images/Pen.png"/>
+        </a>
+        <div class="product-meta">
+         <small>
+          MADE TO ORDER
+         </small>
+         <h3>
+          Custom Pen
+         </h3>
+         <a href="https://wa.me/919123203897?text=Hello%20Kittu%20Graphics%2C%20please%20share%20details%20and%20price%20for%20Custom%20Pen." rel="noopener" target="_blank">
+          Get a quote
+          <b>
+           &nearrow;
+          </b>
+         </a>
+        </div>
+       </article>
+       <article class="product-card">
+        <a class="product-img" href="Images/Bottle.png" rel="noopener" target="_blank">
+         <img alt="Custom Bottle" loading="lazy" src="Images/Bottle.png"/>
+        </a>
+        <div class="product-meta">
+         <small>
+          MADE TO ORDER
+         </small>
+         <h3>
+          Custom Bottle
+         </h3>
+         <a href="https://wa.me/919123203897?text=Hello%20Kittu%20Graphics%2C%20please%20share%20details%20and%20price%20for%20Custom%20Bottle." rel="noopener" target="_blank">
+          Get a quote
+          <b>
+           &nearrow;
+          </b>
+         </a>
+        </div>
+       </article>
+       </article>
+       <article class="product-card">
+        <a class="product-img" href="Images/Wrist Band.png" rel="noopener" target="_blank">
+         <img alt="Custom Bottle" loading="lazy" src="Images/Wrist Band.png"/>
+        </a>
+        <div class="product-meta">
+         <small>
+          MADE TO ORDER
+         </small>
+         <h3>
+          Wrist Band
+         </h3>
+         <a href="https://wa.me/919123203897?text=Hello%20Kittu%20Graphics%2C%20please%20share%20details%20and%20price%20for%20Custom%20Bottle." rel="noopener" target="_blank">
+          Get a quote
+          <b>
+           &nearrow;
+          </b>
+         </a>
+        </div>
+       </article>
+        </article>
+       <article class="product-card">
+        <a class="product-img" href="Images/Mouse Pad.png" rel="noopener" target="_blank">
+         <img alt="Custom Bottle" loading="lazy" src="Images/Mouse Pad.png"/>
+        </a>
+        <div class="product-meta">
+         <small>
+          MADE TO ORDER
+         </small>
+         <h3>
+          Mouse Pad
+         </h3>
+         <a href="https://wa.me/919123203897?text=Hello%20Kittu%20Graphics%2C%20please%20share%20details%20and%20price%20for%20Custom%20Bottle." rel="noopener" target="_blank">
+          Get a quote
+          <b>
+           &nearrow;
+          </b>
+         </a>
+        </div>
+       </article>
+       <article class="product-card">
+        <a class="product-img" href="Images/Key Chain.png" rel="noopener" target="_blank">
+         <img alt="Key Chain" loading="lazy" src="Images/Key Chain.png"/>
+        </a>
+        <div class="product-meta">
+         <small>
+          MADE TO ORDER
+         </small>
+         <h3>
+          Key Chain
+         </h3>
+         <a href="https://wa.me/919123203897?text=Hello%20Kittu%20Graphics%2C%20please%20share%20details%20and%20price%20for%20Key%20Chain." rel="noopener" target="_blank">
+          Get a quote
+          <b>
+           &nearrow;
+          </b>
+         </a>
+        </div>
+       </article>
+       <article class="product-card">
+        <a class="product-img" href="Images/Atm Pocuh.png" rel="noopener" target="_blank">
+         <img alt="Atm Pouch" loading="lazy" src="Images/Atm Pocuh.png"/>
+        </a>
+        <div class="product-meta">
+         <small>
+          MADE TO ORDER
+         </small>
+         <h3>
+          Atm Pouch
+         </h3>
+         <a href="https://wa.me/919123203897?text=Hello%20Kittu%20Graphics%2C%20please%20share%20details%20and%20price%20for%20Atm%20Pouch." rel="noopener" target="_blank">
+          Get a quote
+          <b>
+           &nearrow;
+          </b>
+         </a>
+        </div>
+       </article>
+       <article class="product-card">
+        <a class="product-img" href="Images/Carry Bag.png" rel="noopener" target="_blank">
+         <img alt="Carry Bag" loading="lazy" src="Images/Carry Bag.png"/>
+        </a>
+        <div class="product-meta">
+         <small>
+          MADE TO ORDER
+         </small>
+         <h3>
+          Carry Bag
+         </h3>
+         <a href="https://wa.me/919123203897?text=Hello%20Kittu%20Graphics%2C%20please%20share%20details%20and%20price%20for%20Carry%20Bag." rel="noopener" target="_blank">
+          Get a quote
+          <b>
+           &nearrow;
+          </b>
+         </a>
+        </div>
+       </article>
+       <article class="product-card">
+        <a class="product-img" href="Images/Medal.png" rel="noopener" target="_blank">
+         <img alt="Pamphlet" loading="lazy" src="Images/Medal.png"/>
+        </a>
+        <div class="product-meta">
+         <small>
+          MADE TO ORDER
+         </small>
+         <h3>
+          Medal
+         </h3>
+         <a href="https://wa.me/919123203897?text=Hello%20Kittu%20Graphics%2C%20please%20share%20details%20and%20price%20for%20Medal." rel="noopener" target="_blank">
+          Get a quote
+          <b>
+           &nearrow;
+          </b>
+         </a>
+        </div>
+       </article>
+       <article class="product-card">
+        <a class="product-img" href="Images/Award.png" rel="noopener" target="_blank">
+         <img alt="Pamphlet" loading="lazy" src="Images/Award.png"/>
+        </a>
+        <div class="product-meta">
+         <small>
+          MADE TO ORDER
+         </small>
+         <h3>
+          Crystal Award
+         </h3>
+         <a href="https://wa.me/919123203897?text=Hello%20Kittu%20Graphics%2C%20please%20share%20details%20and%20price%20for%20Crystal%20Award." rel="noopener" target="_blank">
+          Get a quote
+          <b>
+           &nearrow;
+          </b>
+         </a>
+        </div>
+       </article>
+      </div>
+     </div>
+     <div class="catalog-group" id="large-format">
+      <div class="group-head">
+       <h3>
+        Large Format Printing &amp; Signage
+       </h3>
+       <a href="#contact">
+        Discuss your project &nearrow;
+       </a>
+      </div>
+      <div class="product-grid">
+       <article class="product-card">
+        <a class="product-img" href="Images/Flex Printing.png" rel="noopener" target="_blank">
+         <img alt="Flex Banner" loading="lazy" src="Images/Flex Printing.png"/>
+        </a>
+        <div class="product-meta">
+         <small>
+          MADE TO ORDER
+         </small>
+         <h3>
+          Flex Banner
+         </h3>
+         <a href="https://wa.me/919123203897?text=Hello%20Kittu%20Graphics%2C%20please%20share%20details%20and%20price%20for%20Flex%20Banner." rel="noopener" target="_blank">
+          Get a quote
+          <b>
+           &nearrow;
+          </b>
+         </a>
+        </div>
+       </article>
+       <article class="product-card">
+        <a class="product-img" href="Images/Vinyl Printing.png" rel="noopener" target="_blank">
+         <img alt="Vinyl Printing" loading="lazy" src="Images/Vinyl Printing.png"/>
+        </a>
+        <div class="product-meta">
+         <small>
+          MADE TO ORDER
+         </small>
+         <h3>
+          Vinyl Printing
+         </h3>
+         <a href="https://wa.me/919123203897?text=Hello%20Kittu%20Graphics%2C%20please%20share%20details%20and%20price%20for%20Vinyl%20Printing." rel="noopener" target="_blank">
+          Get a quote
+          <b>
+           &nearrow;
+          </b>
+         </a>
+        </div>
+       </article>
+       <article class="product-card">
+        <a class="product-img" href="Images/One Way Vision.png" rel="noopener" target="_blank">
+         <img alt="One Way Vision" loading="lazy" src="Images/One Way Vision.png"/>
+        </a>
+        <div class="product-meta">
+         <small>
+          MADE TO ORDER
+         </small>
+         <h3>
+          One Way Vision
+         </h3>
+         <a href="https://wa.me/919123203897?text=Hello%20Kittu%20Graphics%2C%20please%20share%20details%20and%20price%20for%20One%20Way%20Vision." rel="noopener" target="_blank">
+          Get a quote
+          <b>
+           &nearrow;
+          </b>
+         </a>
+        </div>
+       </article>
+       <article class="product-card">
+        <a class="product-img" href="Images/Acrlic Sign Board.png" rel="noopener" target="_blank">
+         <img alt="Acrylic Sign Board" loading="lazy" src="Images/Acrlic Sign Board.png"/>
+        </a>
+        <div class="product-meta">
+         <small>
+          MADE TO ORDER
+         </small>
+         <h3>
+          Acrylic Sign Board
+         </h3>
+         <a href="https://wa.me/919123203897?text=Hello%20Kittu%20Graphics%2C%20please%20share%20details%20and%20price%20for%20Acrylic%20Sign%20Board." rel="noopener" target="_blank">
+          Get a quote
+          <b>
+           &nearrow;
+          </b>
+         </a>
+        </div>
+       </article>
+       </article>
+       <article class="product-card">
+        <a class="product-img" href="Images/Signage.png" rel="noopener" target="_blank">
+         <img alt="Flyers" loading="lazy" src="Images/Signage.png"/>
+        </a>
+        <div class="product-meta">
+         <small>
+          MADE TO ORDER
+         </small>
+         <h3>
+          Industrial Signage
+         </h3>
+         <a href="https://wa.me/919123203897?text=Hello%20Kittu%20Graphics%2C%20please%20share%20details%20and%20price%20for%20Flyers." rel="noopener" target="_blank">
+          Get a quote
+          <b>
+           &nearrow;
+          </b>
+         </a>
+        </div>
+       </article>
+        <article class="product-card">
+        <a class="product-img" href="Images/Promotinal table.png" rel="noopener" target="_blank">
+         <img alt="Rollup Standee" loading="lazy" src="Images/Promotinal table.png"/>
+        </a>
+        <div class="product-meta">
+         <small>
+          MADE TO ORDER
+         </small>
+         <h3>
+          Promotional Table
+         </h3>
+         <a href="https://wa.me/919123203897?text=Hello%20Kittu%20Graphics%2C%20please%20share%20details%20and%20" rel="noopener" target="_blank">
+          Get a quote
+          <b>
+           &nearrow;
+          </b>
+         </a>
+        </div>
+       </article>
+       <article class="product-card">
+        <a class="product-img" href="Images/Rollup Standee.png" rel="noopener" target="_blank">
+         <img alt="Rollup Standee" loading="lazy" src="Images/Rollup Standee.png"/>
+        </a>
+        <div class="product-meta">
+         <small>
+          MADE TO ORDER
+         </small>
+         <h3>
+          Rollup Standee
+         </h3>
+         <a href="https://wa.me/919123203897?text=Hello%20Kittu%20Graphics%2C%20please%20share%20details%20and%20" rel="noopener" target="_blank">
+          Get a quote
+          <b>
+           &nearrow;
+          </b>
+         </a>
+        </div>
+       </article>
+       <article class="product-card">
+        <a class="product-img" href="Images/Reverse Cut Frosted Sticker.png" rel="noopener" target="_blank">
+         <img alt="Pamphlet" loading="lazy" src="Images/Reverse Cut Frosted Sticker.png"/>
+        </a>
+        <div class="product-meta">
+         <small>
+          MADE TO ORDER
+         </small>
+         <h3>
+          Reverse Cut Frosted Sticker
+         </h3>
+         <a href="https://wa.me/919123203897?text=Hello%20Kittu%20Graphics%2C%20please%20share%20details%20and%20price%20for%20House%20Name%20Plate." rel="noopener" target="_blank">
+          Get a quote
+          <b>
+           &nearrow;
+          </b>
+         </a>
+        </div>
+       </article>
+      </div>
+     </div>
+     <p class="no-results" hidden="" id="no-results">
+      No matching products found.
+     </p>
     </div>
-  </div>
-</section>
-
-<section class="cta">
-  <div class="container">
-    <div class="cta-box">
-      <div><h2>Have a printing project in mind?</h2><p>Tell us what you need and let's turn your idea into a professional print.</p></div>
-      <a class="btn btn-primary" href="#contact">Contact Kittu Graphics →</a>
+   </section>
+   
+   <!-- SECTION: process -->
+   <section class="process">
+    <div class="wrap">
+     <div class="center-heading">
+      <span class="section-tag">
+       
+      </span>
+      <h2>
+       Four steps to get
+       <br/>
+       <em>
+        your job done.
+       </em>
+      </h2>
+      <p>
+       Getting your printing requirement started is simple. Tell us what you need and we will guide you through the process.
+      </p>
+     </div>
+     <div class="process-grid">
+      <article>
+       <b>
+        01
+       </b>
+       <i>
+        &telrec;
+       </i>
+       <h3>
+        Select a Service
+       </h3>
+       <p>
+        Choose the product or service that fits your requirement.
+       </p>
+      </article>
+      <article>
+       <b>
+        02
+       </b>
+       <i>
+        ✉
+       </i>
+       <h3>
+        Request a Quote
+       </h3>
+       <p>
+        Share size, quantity, artwork and other project details.
+       </p>
+      </article>
+      <article>
+       <b>
+        03
+       </b>
+       <i>
+        &checkmark;
+       </i>
+       <h3>
+        Approve the Details
+       </h3>
+       <p>
+        Confirm the quote and design or production details with us.
+       </p>
+      </article>
+      <article>
+       <b>
+        04
+       </b>
+       <i>
+        &nearrow;
+       </i>
+       <h3>
+        Order Delivered
+       </h3>
+       <p>
+        We complete your job and coordinate the handover.
+       </p>
+      </article>
+     </div>
     </div>
-  </div>
-</section>
-</main>
-
-<footer>
-  <div class="container footer-inner">
-    <div class="footer-brand">Kittu <span>Graphics</span></div>
-    <div>© 2026 Kittu Graphics — All Rights Reserved</div>
-     <div>Design & Developed By Kittu Rajput</div>
-  </div>
-</footer>
-
-
-
-<script id="contact-form-script">
-function submitContactForm(event){
-  event.preventDefault();
-  const f=event.target;
-  const text=`Hello Kittu Graphics!%0A%0AName: ${encodeURIComponent(f.name.value)}%0APhone: ${encodeURIComponent(f.phone.value)}%0AEmail: ${encodeURIComponent(f.email.value)}%0AService: ${encodeURIComponent(f.service.value)}%0AMessage: ${encodeURIComponent(f.message.value)}`;
-  const status=document.getElementById("contact-status");
-  status.textContent="Opening WhatsApp...";
-  window.open(`https://wa.me/919123203897?text=${text}`,"_blank");
-  return false;
-}
-</script>
-
-</body>
+   </section>
+   
+   <!-- SECTION: faq -->
+   <section class="faq" id="faq">
+    <div class="wrap faq-grid">
+     <div>
+      <span class="section-tag">
+       NEED TO KNOW MORE?
+      </span>
+      <h2>
+       Frequently asked
+       <br/>
+       <em>
+        questions.
+       </em>
+      </h2>
+      <p>
+       Here are answers to a few common questions. If you need more information, our team is happy to help.
+      </p>
+      <a class="btn btn-orange" href="#contact">
+       Ask us on WhatsApp &nearrow;
+      </a>
+     </div>
+     <div class="faq-list">
+      <details open="">
+       <summary>
+        What printing services do you offer?
+       </summary>
+       <p>
+        We offer graphic designing, digital and offset printing, flex and vinyl printing, signage, stationery, customized gifts and promotional products.
+       </p>
+      </details>
+      <details>
+       <summary>
+        Can I customize products with my own design or logo?
+       </summary>
+       <p>
+        Yes. Many products can be customized with your logo, artwork, text, colors and other requirements. Share your design or ask us for design assistance.
+       </p>
+      </details>
+      <details>
+       <summary>
+        How can I get a price quotation?
+       </summary>
+       <p>
+        Send us the product name, size, quantity and any design details through the enquiry form or WhatsApp. We will discuss the requirements and share a quotation.
+       </p>
+      </details>
+      <details>
+       <summary>
+        Which file formats can I send for printing?
+       </summary>
+       <p>
+        You can share common artwork formats such as PDF, JPG, PNG, AI, PSD or CDR. We can review your file and advise if any print preparation is needed.
+       </p>
+      </details>
+      <details>
+       <summary>
+        Do you accept bulk and business orders?
+       </summary>
+       <p>
+        Yes. Contact us with your product, quantity and timeline so we can understand the job and provide a suitable quotation.
+       </p>
+      </details>
+      <details>
+       <summary>
+        How long does an order take?
+       </summary>
+       <p>
+        Turnaround depends on product type, quantity, finishing and artwork readiness. We will confirm an estimated timeline after reviewing your requirement.
+       </p>
+      </details>
+     </div>
+    </div>
+   </section>
+   
+   <!-- SECTION: client-strip -->
+   <section class="client-strip">
+    <div class="wrap">
+     <span class="section-tag">
+      BUILT FOR BUSINESSES &amp; EVERYDAY IDEAS
+     </span>
+     <div>
+      <b>
+       BUSINESS PRINT
+      </b>
+      <b>
+       CORPORATE GIVEAWAYS
+      </b>
+      <b>
+       EVENT BRANDING
+      </b>
+      <b>
+       PERSONALIZED PRODUCTS
+      </b>
+      <b>
+       LARGE FORMAT &amp; SIGNAGE
+      </b>
+     </div>
+    </div>
+   </section>
+   
+   <!-- SECTION: OUR CLIENTS - AUTOMATIC SLIDER WITH 8 LARGE LOGOS -->
+   <section class="our-clients" id="clients">
+    <div class="wrap">
+     <div class="center-heading">
+      <span class="section-tag">OUR CLIENTS</span>
+      <h2>Our Valueable<br/><em>Clients</em></h2>
+      <p>A selection of brands and businesses we work with.</p>
+     </div>
+     <div class="clients-marquee" aria-label="Our client logos sliding showcase">
+      <div class="clients-marquee-track">
+       <div class="clients-marquee-group">       <article class="client-logo-card"><div class="client-logo-placeholder"><img class="client-logo-image" src="Images/Sk logo.jpeg" alt="Client 01 logo" loading="lazy"/></div></article>
+       <article class="client-logo-card"><div class="client-logo-placeholder"><img class="client-logo-image" src="Images/True x.logo.jpeg" alt="Client 02 logo" loading="lazy"/></div></article>
+       <article class="client-logo-card"><div class="client-logo-placeholder"><img class="client-logo-image" src="Images/Rana.logo.jpeg" alt="Client 03 logo" loading="lazy"/></div></article>
+       <article class="client-logo-card"><div class="client-logo-placeholder"><img class="client-logo-image" src="Images/Technico.logo.jpeg" alt="Client 04 logo" loading="lazy"/></div></article>
+       <article class="client-logo-card"><div class="client-logo-placeholder"><img class="client-logo-image" src="Images/Snajay.logo.jpeg" alt="Client 05 logo" loading="lazy"/></div></article>
+       <article class="client-logo-card"><div class="client-logo-placeholder"><img class="client-logo-image" src="Images/Rayansh.logo.jpeg" alt="Client 06 logo" loading="lazy"/></div></article>
+       <article class="client-logo-card"><div class="client-logo-placeholder"><img class="client-logo-image" src="Images/Urious.logo.jpeg" alt="Client 07 logo" loading="lazy"/></div></article>
+       <article class="client-logo-card"><div class="client-logo-placeholder"><img class="client-logo-image" src="Images/Tiska.logo.jpeg" alt="Client 08 logo" loading="lazy"/></div></article>
+       </div>
+       <div class="clients-marquee-group" aria-hidden="true">       <article class="client-logo-card"><div class="client-logo-placeholder"><img class="client-logo-image" src="Images/Sk logo.jpeg" alt="Client 01 logo" loading="lazy"/></div></article>
+       <article class="client-logo-card"><div class="client-logo-placeholder"><img class="client-logo-image" src="Images/True x.logo.jpeg" alt="Client 02 logo" loading="lazy"/></div></article>
+       <article class="client-logo-card"><div class="client-logo-placeholder"><img class="client-logo-image" src="Images/Rana.logo.jpeg" alt="Client 03 logo" loading="lazy"/></div></article>
+       <article class="client-logo-card"><div class="client-logo-placeholder"><img class="client-logo-image" src="Images/Technico.logo.jpeg" alt="Client 04 logo" loading="lazy"/></div></article>
+       <article class="client-logo-card"><div class="client-logo-placeholder"><img class="client-logo-image" src="Images/Snajay.logo.jpeg" alt="Client 05 logo" loading="lazy"/></div></article>
+       <article class="client-logo-card"><div class="client-logo-placeholder"><img class="client-logo-image" src="Images/Rayansh.logo.jpeg" alt="Client 06 logo" loading="lazy"/></div></article>
+       <article class="client-logo-card"><div class="client-logo-placeholder"><img class="client-logo-image" src="Images/Urious.logo.jpeg" alt="Client 07 logo" loading="lazy"/></div></article>
+       <article class="client-logo-card"><div class="client-logo-placeholder"><img class="client-logo-image" src="Images/Tiska.logo.jpeg" alt="Client 08 logo" loading="lazy"/></div></article>
+       </div>
+      </div>
+     </div>
+    </div>
+   </section>
+   
+   <!-- SECTION: gallery -->
+   <section class="gallery" id="gallery">
+    <div class="wrap">
+     <div class="catalog-title">
+      <div>
+       <span class="section-tag">
+        A LOOK AT WHAT WE CREATE
+       </span>
+       <h2>
+        Our product
+        <em>
+         gallery.
+        </em>
+       </h2>
+      </div>
+      <p>
+       Explore a selection of printing, gifting and branding work from Kittu Graphics.
+      </p>
+     </div>
+     <div class="gallery-grid gallery-grid-many">
+      <a href="Images/Visting Card.png" rel="noopener" target="_blank">
+       <img alt="Business Cards" loading="lazy" src="Images/Visting Card.png"/>
+       <span>
+        Business Cards
+       </span>
+      </a>
+      <a href="Images/Mug.png" rel="noopener" target="_blank">
+       <img alt="Customized Mugs" loading="lazy" src="Images/Mug.png"/>
+       <span>
+        Customized Mugs
+       </span>
+      </a>
+      <a href="Images/T-Shirt.png" rel="noopener" target="_blank">
+       <img alt="Printed T-Shirts" loading="lazy" src="Images/T-Shirt.png"/>
+       <span>
+        Printed T-Shirts
+       </span>
+      </a>
+      <a href="Images/Flex Printing.png" rel="noopener" target="_blank">
+       <img alt="Flex Banners" loading="lazy" src="Images/Flex Printing.png"/>
+       <span>
+        Flex Banners
+       </span>
+      </a>
+      <a href="Images/Acrlic Sign Board.png" rel="noopener" target="_blank">
+       <img alt="Acrylic Sign Boards" loading="lazy" src="Images/Acrlic Sign Board.png"/>
+       <span>
+        Acrylic Sign Boards
+       </span>
+      </a>
+      <a href="Images/House Name Plate.jpeg" rel="noopener" target="_blank">
+       <img alt="Awards &amp; Plaques" loading="lazy" src="Images/House Name Plate.jpeg"/>
+       <span>
+        Awards &amp; Plaques
+       </span>
+      </a>
+      <a href="Images/Flyers.png" rel="noopener" target="_blank">
+       <img alt="Flyers &amp; Brochures" loading="lazy" src="Images/Flyers.png"/>
+       <span>
+        Flyers &amp; Brochures
+       </span>
+      </a>
+      <a href="Images/Identity Card.png" rel="noopener" target="_blank">
+       <img alt="Identity Cards" loading="lazy" src="Images/Identity Card.png"/>
+       <span>
+        Identity Cards
+       </span>
+      </a>
+     </div>
+    </div>
+   </section>
+   
+   <!-- SECTION: cta -->
+   <section class="cta">
+    <div class="wrap cta-inner">
+     <div>
+      <span class="section-tag">
+       HAVE A PROJECT IN MIND?
+      </span>
+      <h2>
+       Let's create something
+       <br/>
+       <em>
+        amazing together.
+       </em>
+      </h2>
+      <p>
+       Tell us what you need. We'll help you find the right print solution.
+      </p>
+     </div>
+     <div class="cta-actions">
+      <a class="btn btn-orange" href="https://wa.me/919811351107" rel="noopener" target="_blank">
+       WhatsApp Us &nearrow;
+      </a>
+      <a class="btn btn-outline-dark" href="tel:+919811351107">
+       Call Now
+      </a>
+     </div>
+    </div>
+   </section>
+  </main>
+  
+   <!-- SECTION: contact -->
+   <section class="rps-cta enquiry-section" id="contact">
+   <div class="wrap enquiry-layout">
+    <div class="enquiry-copy">
+     <span class="section-tag">
+      SEND ENQUIRY
+     </span>
+     <h2>
+      Tell us what you
+      <br/>
+      <em>
+       would like to create.
+      </em>
+     </h2>
+     <p>
+      Share a few details about your printing or customization requirement. Your enquiry will open in WhatsApp so our team can respond.
+     </p>
+     <div class="enquiry-contact">
+      <a href="tel:+919811351107">
+       &phone; +91 9811351107
+      </a>
+      <a href="mailto:kittugraphics97@gmail.com">
+       ✉ kittugraphics97@gmail.com
+      </a>
+      <span>
+       &target; Mohan Garden, New Delhi, India
+      </span>
+     </div>
+    </div>
+    <form class="enquiry-form" id="enquiry-form">
+     <label>
+      Your Name
+      <input name="name" placeholder="Enter your name" required="" type="text"/>
+     </label>
+     <label>
+      Mobile Number
+      <input name="phone" placeholder="Enter mobile number" required="" type="tel"/>
+     </label>
+     <label>
+      Interested In
+      <select name="product" required="">
+       <option value="">
+        Select a product or service
+       </option>
+       <option>
+        Business Printing
+       </option>
+       <option>
+        Customized Gifts
+       </option>
+       <option>
+        T-Shirt &amp; Cap Printing
+       </option>
+       <option>
+        Flex, Vinyl &amp; Signage
+       </option>
+       <option>
+        Laser Engraving
+       </option>
+       <option>
+        Wedding &amp; Invitation Cards
+       </option>
+       <option>
+        Other / Custom Requirement
+       </option>
+      </select>
+     </label>
+     <label>
+      Enquiry Details
+      <textarea name="details" placeholder="Product size, quantity, design or other details" rows="4"></textarea>
+     </label>
+     <button class="btn btn-orange" type="submit">
+      Send Enquiry on WhatsApp &nearrow;
+     </button>
+     <small>
+      We&rsquo;ll use these details only to respond to your enquiry.
+     </small>
+    </form>
+   </div>
+  </section>
+  
+  
+  <!-- FOOTER AREA: Business details, quick links and social media -->
+  <footer>
+   <div class="wrap">
+    <div class="footer-grid">
+     <div class="footer-about">
+      <a aria-label="Kittu Graphics home" class="brand brand-logo" href="#home">
+       <img alt="Kittu Graphics &mdash; Designing &amp; Printing" src="Images/kittu-graphics-logo.webp"/>
+      </a>
+      <p>
+       Kittu Graphics is your creative partner for printing, customized gifts, signage and branding solutions in New Delhi. We help turn ideas into quality printed products.
+      </p>
+      <a class="footer-whatsapp" href="https://wa.me/919811351107" rel="noopener" target="_blank">
+       Quote on WhatsApp &nearrow;
+      </a>
+      <div aria-label="Social media" class="social-links">
+       <a class="social-instagram" aria-label="Instagram" href="https://www.instagram.com/kittu_graphics?igsh=eWg0Mm5hbWowM296" rel="noopener" target="_blank">
+        <svg aria-hidden="true" viewBox="0 0 24 24" class="social-icon"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor"/></svg>
+       </a>
+       <a class="social-facebook" aria-label="Facebook" href="https://www.facebook.com/share/1BUM9ScPSy" rel="noopener" target="_blank">
+        <svg aria-hidden="true" viewBox="0 0 24 24" class="social-icon"><path fill="currentColor" d="M13.4 21v-8h2.7l.4-3.1h-3.1v-2c0-.9.3-1.5 1.6-1.5h1.7V3.6c-.3 0-1.3-.1-2.4-.1-2.4 0-4 1.5-4 4.2v2.2H7.6V13h2.7v8z"/></svg>
+       </a>
+       <a class="social-youtube" aria-label="YouTube" href="https://youtube.com/@kittugraphics?si=MqNrzxVkN-6fCLa6" rel="noopener" target="_blank">
+        <svg aria-hidden="true" viewBox="0 0 24 24" class="social-icon"><path fill="currentColor" d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8ZM9.6 15.6V8.4l6.3 3.6z"/></svg>
+       </a>
+       <a class="social-whatsapp" aria-label="WhatsApp" href="https://wa.me/919811351107" rel="noopener" target="_blank">
+        <svg aria-hidden="true" viewBox="0 0 24 24" class="social-icon"><path fill="currentColor" d="M20.5 3.5A11.8 11.8 0 0 0 2 17.7L.5 23.5l5.9-1.5A11.8 11.8 0 0 0 20.5 3.5ZM12 21a9 9 0 0 1-4.6-1.3l-.3-.2-3.5.9.9-3.4-.2-.4A9 9 0 1 1 12 21Zm5-6.7c-.3-.2-1.7-.9-2-.9s-.5-.2-.7.2-.8.9-1 1.1-.4.2-.7.1a7.4 7.4 0 0 1-2.2-1.4 8.2 8.2 0 0 1-1.5-1.9c-.2-.3 0-.5.2-.7l.5-.6.2-.5c.1-.2 0-.4 0-.6l-.9-2.1c-.2-.5-.5-.4-.7-.4h-.6c-.2 0-.6.1-.9.4s-1.2 1.2-1.2 2.8 1.2 3.2 1.4 3.4a11.2 11.2 0 0 0 4.4 3.9c.6.3 1.1.5 1.5.6.6.2 1.2.2 1.6.1.5-.1 1.7-.7 1.9-1.4.2-.7.2-1.3.1-1.4s-.2-.2-.5-.4Z"/></svg>
+       </a>
+      </div>
+     </div>
+     <div>
+      <h4>
+       OUR SERVICES
+      </h4>
+      <a href="#corporate">
+       Corporate Printing
+      </a>
+      <a href="#gifts">
+       Customized Gifts
+      </a>
+      <a href="#large-format">
+       Large Format Printing
+      </a>
+      <a href="#large-format">
+       Signage &amp; Branding
+      </a>
+      <a href="#contact">
+       Graphic Designing
+      </a>
+     </div>
+     <div>
+      <h4>
+       QUICK LINKS
+      </h4>
+      <a href="#about">
+       About Us
+      </a>
+      <a href="#catalog">
+       Products
+      </a>
+      <a href="#clients">
+       Our Clients
+      </a>
+      <a href="#gallery">
+       Gallery
+      </a>
+      <a href="#contact">
+       Send Enquiry
+      </a>
+      <a href="#faq">
+       FAQs
+      </a>
+     </div>
+     <div>
+      <h4>
+       CONTACT DETAILS
+      </h4>
+      <a href="tel:+919811351107">
+       +919811351107
+      </a>
+      <a href="mailto:kittugraphics97@gmail.com">
+       kittugraphics97@gmail.com
+      </a>
+      <p>
+       Mohan Garden,
+       <br/>
+       New Delhi, India
+      </p>
+      <span class="footer-hours">
+       Enquiries: Monday &ndash; Saturday
+      </span>
+     </div>
+    </div>
+    <div class="footer-bottom">
+     <span>
+      &copy; 2026 Kittu Graphics. All Rights Reserved.
+     </span>
+     <span>
+      PRINT &middot; DESIGN &middot; CREATE
+     </span>
+    </div>
+   </div>
+  </footer>
+  <a aria-label="WhatsApp" class="floating-wa" href="https://wa.me/919811351107" rel="noopener" target="_blank">
+   ☏
+  </a>
+  <a aria-label="Back to top" class="back-top" href="#home">
+   &uarr;
+  </a>
+  <!-- JAVASCRIPT: Website interactions -->
+  <script src="script.js">
+  </script>
+ </body>
 </html>
