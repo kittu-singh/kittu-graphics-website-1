@@ -193,7 +193,7 @@ header {
 }
 
 .nav-links>a:hover,.nav-products>button:hover {
-    color:#f5490b
+    color:#ff9a76
 }
 
 .nav-products {
@@ -236,6 +236,7 @@ header {
     color:white!important
 }
 
+/* MEGA MENU: Dropdown panel and product-category navigation */
 .mega-menu {
     display:none;
     
@@ -1652,6 +1653,7 @@ section {
 
 }
 
+/* EXTRA SMALL SCREEN CSS: Layout adjustments for narrow mobile devices */
 @media(max-width:390px) {
     .brand {
     font-size:13px
@@ -2686,6 +2688,7 @@ section {
 }
 
 /* FLOATING NAVIGATION HELPERS: Back-to-top and keyboard skip link */
+/* BACK TO TOP: Floating button visibility and positioning */
 .back-top {
     position:fixed;
     
@@ -5123,3 +5126,8 @@ to { transform: translateX(-50%);
 }
 @media (prefers-reduced-motion: reduce) { .clients-marquee-track { animation: none;
      } }
+
+/* HIDE ONLY THE TOP UTILITY BAR */
+.utility-search {
+    display: none !important;
+}
