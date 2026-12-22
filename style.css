@@ -5131,3 +5131,7 @@ to { transform: translateX(-50%);
 .utility-search {
     display: none !important;
 }
+.hero-proof strong,
+.hero-proof span {
+    color: #000000 !important;
+}
